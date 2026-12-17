@@ -1,4 +1,4 @@
-> English translation for readers. The Chinese file codebook_v2.1.md (sha256 5f0847412d3cbd2b4a70b5bb3b26cb87e1181804fa241c31dbb0d10c89147ab2) is the frozen version that the models received; if the two differ, the Chinese file governs.
+> English translation for readers. The models received the Chinese codebook contained in `prompts/label_prompt_v5.1.md`. If the two differ, the Chinese text governs.
 
 # Codebook v2.1 (draft, to be frozen as prereg-v5 after review by the advisor)
 

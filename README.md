@@ -55,8 +55,8 @@ The data files keep the names used during labeling. The paper uses the names on 
 | `data/pilot_sample.csv` | The 40 pull requests of the symptom open coding, from which the symptom categories were derived. |
 | `data/model_symptom_coding.csv` | The symptom codes that the two models wrote for these 40 pull requests, one row per code. The codes are in Chinese. |
 | `codebook/codebook_v1.2_en.md` | The codebook of the two annotators, translated from the Chinese version that they used. |
-| `prompts/` | The prompts, codebook, and JSON output schemas, as the models received them (in Chinese). `prompts/en/codebook_v2.1_en.md` is an English translation of the model codebook, and `prompts/en/glossary.md` translates the category names in `data/model_screening.csv`. |
-| `scripts/` | The script that called the two models, the script that merged their outputs into the two model tables, and the scripts for the numbers, the agreement, and the figures of the paper. |
+| `prompts/` | The prompts and JSON output schemas, as the models received them (in Chinese). The screening prompt contains the codebook of the models, and `prompts/en/codebook_v2.1_en.md` is an English translation of that codebook, and `prompts/en/glossary.md` translates the category names in `data/model_screening.csv`. |
+| `scripts/` | The script that called the two models, and the scripts for the numbers, the agreement, and the figures of the paper. |
 | `results/paper_numbers.json`, `results/agreement.json` | The numbers reported in the paper and the agreement of Table 3. |
 
 The labels in `data/labels.csv`, `data/handoff_coding.csv`, and `data/relabel/` use English category names. The free-text reasons that the annotators wrote are not included.
@@ -74,11 +74,11 @@ The agreement before discussion in Table 3 is computed on the 128 pull requests 
 
 | Step | Prompt and schema | Judgments | Input of each pull request |
 |---|---|---|---|
-| Screening of the 369 candidates | `label_prompt_v5.1.md` (it contains `codebook_v2.1.md`), `label_schema_v5.1.json` | `data/model_screening.csv` | title, body, and comments of the pull request and of the issues that it closes |
+| Screening of the 369 candidates | `label_prompt_v5.1.md`, `label_schema_v5.1.json` | `data/model_screening.csv` | title, body, and comments of the pull request and of the issues that it closes |
 | Symptom open coding of the 40 pilot pull requests | `symptom_opencode_v9.md`, `symptom_opencode_v9.json` | `data/model_symptom_coding.csv` | the same text and the code diff |
 
 Models: Claude Opus 5.5 (`claude-opus-5-5`, Claude Code 2.1.286) and GPT-6 Astra (`gpt-6-astra`, codex-cli 0.162.0-alpha.17.2), both with high reasoning effort.
-`scripts/run_models.py` called the models, one call per pull request, and `scripts/merge_model_outputs.py` merged the outputs into the two tables.
+`scripts/run_models.py` called the models, one call per pull request, and the two tables merge the outputs of these calls.
 The text of the pull requests and their comments is not included, because it was written by GitHub users. Each pull request can be opened on GitHub from its repository and number.
 
 ## Reproducing the numbers and figures

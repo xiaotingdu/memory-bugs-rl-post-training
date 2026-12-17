@@ -1,0 +1,85 @@
+{
+ "filtering": {
+  "bugs": 128,
+  "same": 109,
+  "kappa": 0.66,
+  "decided_by": {
+   "Independent agreement": 108,
+   "Third researcher": 8,
+   "Discussion": 12
+  }
+ },
+ "labeling": {
+  "root_cause": {
+   "bugs": 61,
+   "same": 39,
+   "kappa": 0.52
+  },
+  "stage": {
+   "bugs": 61,
+   "same": 50,
+   "kappa": 0.77
+  },
+  "fault_pattern": {
+   "bugs": 61,
+   "same": 50,
+   "kappa": 0.75
+  },
+  "fix_pattern": {
+   "bugs": 61,
+   "same": 54,
+   "kappa": 0.84
+  },
+  "symptoms": {
+   "bugs": 61,
+   "same": 25,
+   "kappa_pooled": 0.59,
+   "decisions": 549,
+   "kappa_min": 0.0,
+   "kappa_max": 0.75,
+   "per_symptom": {
+    "Out of memory": 0.75,
+    "High memory usage": 0.15,
+    "Memory spike": 0.37,
+    "Workload-dependent growth": 0.49,
+    "Memory retained after use": 0.45,
+    "Memory leak": 0.63,
+    "Ineffective mitigation": 0.0,
+    "Limited functionality": 0.41,
+    "Interrupted run": 0.64
+   }
+  }
+ },
+ "handoff_coding": {
+  "handoff_point": {
+   "bugs": 24,
+   "same": 19,
+   "kappa": 0.71
+  },
+  "switch_direction": {
+   "bugs": 24,
+   "same": 23,
+   "kappa": 0.92
+  },
+  "placement": {
+   "bugs": 24,
+   "same": 19,
+   "kappa": 0.52
+  },
+  "symptom_stage": {
+   "bugs": 24,
+   "same": 16,
+   "kappa": 0.44
+  },
+  "reporting_system": {
+   "bugs": 24,
+   "same": 16,
+   "kappa": 0.45
+  },
+  "holding_system": {
+   "bugs": 24,
+   "same": 20,
+   "kappa": 0.67
+  }
+ }
+}

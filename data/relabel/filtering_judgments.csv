@@ -1,0 +1,129 @@
+﻿bug_id,framework,repository,pull_request,annotator_a,annotator_b,final,failed_criterion,decided_by
+M0096,TRL,huggingface/trl,220,No,No,No,Criterion 1,Independent agreement
+M0101,TRL,huggingface/trl,359,No,No,No,Criterion 2,Independent agreement
+M0164,TRL,huggingface/trl,1531,Yes,Yes,Yes,,Independent agreement
+M0176,TRL,huggingface/trl,1865,Yes,Yes,Yes,,Independent agreement
+M0182,TRL,huggingface/trl,1992,Yes,No,No,Criterion 2,Third researcher
+M0201,TRL,huggingface/trl,2557,Yes,No,Yes,,Third researcher
+M0204,TRL,huggingface/trl,2587,No,No,No,Criterion 1,Independent agreement
+M0209,TRL,huggingface/trl,2683,Yes,Yes,Yes,,Independent agreement
+M0221,TRL,huggingface/trl,2776,Yes,Yes,Yes,,Independent agreement
+M0283,TRL,huggingface/trl,3740,No,No,Yes,,Third researcher
+M0294,TRL,huggingface/trl,4013,No,No,No,Criterion 1,Independent agreement
+M0298,TRL,huggingface/trl,4126,No,No,No,Criterion 2,Independent agreement
+M0299,TRL,huggingface/trl,4140,Yes,Yes,Yes,,Independent agreement
+M0301,TRL,huggingface/trl,4238,Yes,Yes,Yes,,Independent agreement
+M0317,TRL,huggingface/trl,5069,Yes,Yes,Yes,,Independent agreement
+M0333,TRL,huggingface/trl,5197,Yes,Yes,Yes,,Independent agreement
+M0338,TRL,huggingface/trl,5254,No,No,No,Criterion 1,Independent agreement
+M0349,TRL,huggingface/trl,5542,Yes,No,Yes,,Discussion
+M0350,TRL,huggingface/trl,5544,No,No,No,A: Criterion 1; B: Criterion 1 and another criterion,Independent agreement
+M0353,TRL,huggingface/trl,5680,Yes,Yes,Yes,,Independent agreement
+M0354,TRL,huggingface/trl,5681,Yes,Yes,Yes,,Independent agreement
+M0355,TRL,huggingface/trl,5687,Yes,Yes,Yes,,Independent agreement
+M0357,TRL,huggingface/trl,5700,Yes,Yes,Yes,,Independent agreement
+M0361,TRL,huggingface/trl,5730,Yes,Yes,Yes,,Independent agreement
+M0367,TRL,huggingface/trl,5760,Yes,Yes,Yes,,Independent agreement
+M0373,TRL,huggingface/trl,5776,Yes,Yes,Yes,,Independent agreement
+M0380,TRL,huggingface/trl,5799,Yes,Yes,Yes,,Independent agreement
+M0381,TRL,huggingface/trl,5801,Yes,Yes,Yes,,Independent agreement
+M0387,TRL,huggingface/trl,5900,No,No,No,Criterion 1,Independent agreement
+M0395,TRL,huggingface/trl,6103,Yes,Yes,Yes,,Independent agreement
+M0407,TRL,huggingface/trl,6554,Yes,Yes,Yes,,Independent agreement
+M0435,TRL,huggingface/trl,7380,Yes,Yes,Yes,,Independent agreement
+M0439,TRL,huggingface/trl,7412,Yes,No,Yes,,Third researcher
+M0681,veRL,verl-project/verl,60,Yes,Yes,Yes,,Independent agreement
+M0685,veRL,verl-project/verl,153,No,No,No,Criterion 1 and another criterion,Independent agreement
+M0699,veRL,verl-project/verl,402,Yes,Yes,Yes,,Independent agreement
+M0707,veRL,verl-project/verl,495,Yes,No,Yes,,Discussion
+M0716,veRL,verl-project/verl,575,Yes,Yes,Yes,,Independent agreement
+M0730,veRL,verl-project/verl,749,Yes,Yes,Yes,,Independent agreement
+M0743,veRL,verl-project/verl,986,Yes,Yes,Yes,,Independent agreement
+M0744,veRL,verl-project/verl,987,Yes,Yes,Yes,,Independent agreement
+M0746,veRL,verl-project/verl,998,Yes,Yes,Yes,,Independent agreement
+M0750,veRL,verl-project/verl,1081,No,No,No,A: Criterion 1 and another criterion; B: Criterion 1,Independent agreement
+M0788,veRL,verl-project/verl,1629,Yes,Yes,Yes,,Independent agreement
+M0802,veRL,verl-project/verl,1766,Yes,Yes,Yes,,Independent agreement
+M0809,veRL,verl-project/verl,1911,Yes,Yes,Yes,,Independent agreement
+M0827,veRL,verl-project/verl,2105,Yes,No,Yes,,Discussion
+M0843,veRL,verl-project/verl,2253,Yes,Yes,Yes,,Independent agreement
+M0857,veRL,verl-project/verl,2459,Yes,Yes,Yes,,Independent agreement
+M0875,veRL,verl-project/verl,2606,Yes,Yes,Yes,,Independent agreement
+M0880,veRL,verl-project/verl,2678,Yes,Yes,Yes,,Independent agreement
+M0900,veRL,verl-project/verl,2908,Yes,Yes,Yes,,Independent agreement
+M0912,veRL,verl-project/verl,3007,Yes,Yes,Yes,,Independent agreement
+M0915,veRL,verl-project/verl,3020,Yes,No,No,Criterion 1,Third researcher
+M0933,veRL,verl-project/verl,3216,No,No,No,Criterion 3,Independent agreement
+M0978,veRL,verl-project/verl,3861,Yes,No,Yes,,Discussion
+M0993,veRL,verl-project/verl,4005,Yes,Yes,Yes,,Independent agreement
+M0994,veRL,verl-project/verl,4007,Yes,Yes,Yes,,Independent agreement
+M1005,veRL,verl-project/verl,4137,No,Yes,No,Criterion 2,Third researcher
+M1023,veRL,verl-project/verl,4430,Yes,No,Yes,,Third researcher
+M1050,veRL,verl-project/verl,4944,Yes,Yes,Yes,,Independent agreement
+M1064,veRL,verl-project/verl,5079,No,No,No,Criterion 1,Independent agreement
+M1078,veRL,verl-project/verl,5208,No,Yes,No,Criterion 1,Third researcher
+M1079,veRL,verl-project/verl,5212,No,No,No,Criterion 1,Independent agreement
+M1083,veRL,verl-project/verl,5251,No,Yes,No,Criterion 1,Discussion
+M1091,veRL,verl-project/verl,5384,Yes,Yes,Yes,,Independent agreement
+M1092,veRL,verl-project/verl,5406,Yes,Yes,Yes,,Independent agreement
+M1093,veRL,verl-project/verl,5412,Yes,Yes,Yes,,Independent agreement
+M1101,veRL,verl-project/verl,5516,Yes,Yes,Yes,,Independent agreement
+M1119,veRL,verl-project/verl,5705,Yes,Yes,Yes,,Independent agreement
+M1131,veRL,verl-project/verl,5814,Yes,Yes,Yes,,Independent agreement
+M1159,veRL,verl-project/verl,6193,Yes,Yes,Yes,,Independent agreement
+M1174,veRL,verl-project/verl,6324,No,No,No,Criterion 1,Independent agreement
+M1192,veRL,verl-project/verl,6447,Yes,Yes,Yes,,Independent agreement
+M1196,veRL,verl-project/verl,6456,Yes,Yes,Yes,,Independent agreement
+M1208,veRL,verl-project/verl,6593,Yes,Yes,Yes,,Independent agreement
+M1212,veRL,verl-project/verl,6635,Yes,Yes,Yes,,Independent agreement
+M1219,veRL,verl-project/verl,6699,Yes,Yes,Yes,,Independent agreement
+M1223,veRL,verl-project/verl,6738,Yes,Yes,Yes,,Independent agreement
+M1253,veRL,verl-project/verl,6952,Yes,Yes,Yes,,Independent agreement
+M1256,veRL,verl-project/verl,6971,No,No,No,Criterion 1,Independent agreement
+M1257,veRL,verl-project/verl,6972,No,No,No,Criterion 1,Independent agreement
+M1258,veRL,verl-project/verl,6984,Yes,Yes,Yes,,Independent agreement
+M1264,veRL,verl-project/verl,7055,Yes,Yes,Yes,,Independent agreement
+M1307,veRL,verl-project/verl,7458,Yes,No,Yes,,Discussion
+M1320,veRL,verl-project/verl,7539,Yes,Yes,Yes,,Independent agreement
+M1322,veRL,verl-project/verl,7553,Yes,No,Yes,,Discussion
+M1349,veRL,verl-project/verl,7851,No,No,No,Criterion 1,Independent agreement
+M1354,veRL,verl-project/verl,7874,Yes,Yes,Yes,,Independent agreement
+M1356,veRL,verl-project/verl,7903,No,No,No,Criterion 1,Independent agreement
+N0002,NeMo-RL,NVIDIA-NeMo/RL,123,Yes,Yes,Yes,,Independent agreement
+N0003,NeMo-RL,NVIDIA-NeMo/RL,285,Yes,Yes,Yes,,Independent agreement
+N0005,NeMo-RL,NVIDIA-NeMo/RL,544,Yes,Yes,Yes,,Independent agreement
+N0006,NeMo-RL,NVIDIA-NeMo/RL,658,Yes,No,Yes,,Discussion
+N0007,NeMo-RL,NVIDIA-NeMo/RL,687,No,No,No,Criterion 1,Independent agreement
+N0008,NeMo-RL,NVIDIA-NeMo/RL,709,Yes,Yes,Yes,,Independent agreement
+N0009,NeMo-RL,NVIDIA-NeMo/RL,875,Yes,Yes,Yes,,Independent agreement
+N0012,NeMo-RL,NVIDIA-NeMo/RL,926,Yes,Yes,Yes,,Independent agreement
+N0015,NeMo-RL,NVIDIA-NeMo/RL,1109,Yes,Yes,Yes,,Independent agreement
+N0017,NeMo-RL,NVIDIA-NeMo/RL,1147,No,Yes,No,Criterion 1,Discussion
+N0018,NeMo-RL,NVIDIA-NeMo/RL,1159,Yes,Yes,Yes,,Independent agreement
+N0019,NeMo-RL,NVIDIA-NeMo/RL,1163,No,No,No,Criterion 3,Independent agreement
+N0022,NeMo-RL,NVIDIA-NeMo/RL,1257,Yes,No,Yes,,Discussion
+N0027,NeMo-RL,NVIDIA-NeMo/RL,1568,No,No,No,Criterion 3,Independent agreement
+N0028,NeMo-RL,NVIDIA-NeMo/RL,1648,No,No,No,Criterion 1 and another criterion,Independent agreement
+N0029,NeMo-RL,NVIDIA-NeMo/RL,1703,No,No,No,Criterion 3,Independent agreement
+N0031,NeMo-RL,NVIDIA-NeMo/RL,1715,Yes,No,Yes,,Discussion
+N0032,NeMo-RL,NVIDIA-NeMo/RL,1724,No,No,No,A: Criterion 2; B: Criterion 1 and another criterion,Independent agreement
+N0036,NeMo-RL,NVIDIA-NeMo/RL,2036,No,No,No,Criterion 1,Independent agreement
+N0037,NeMo-RL,NVIDIA-NeMo/RL,2139,No,No,No,Criterion 1,Independent agreement
+N0040,NeMo-RL,NVIDIA-NeMo/RL,2285,Yes,Yes,Yes,,Independent agreement
+N0042,NeMo-RL,NVIDIA-NeMo/RL,2300,Yes,Yes,Yes,,Independent agreement
+N0043,NeMo-RL,NVIDIA-NeMo/RL,2342,Yes,Yes,Yes,,Independent agreement
+N0051,NeMo-RL,NVIDIA-NeMo/RL,2670,Yes,Yes,Yes,,Independent agreement
+N0052,NeMo-RL,NVIDIA-NeMo/RL,2772,Yes,Yes,Yes,,Independent agreement
+N0054,NeMo-RL,NVIDIA-NeMo/RL,2873,Yes,No,Yes,,Discussion
+N0055,NeMo-RL,NVIDIA-NeMo/RL,2883,Yes,Yes,Yes,,Independent agreement
+N0057,NeMo-RL,NVIDIA-NeMo/RL,2965,No,No,No,Criterion 1,Independent agreement
+N0059,NeMo-RL,NVIDIA-NeMo/RL,2996,Yes,Yes,Yes,,Independent agreement
+N0061,NeMo-RL,NVIDIA-NeMo/RL,3093,Yes,Yes,Yes,,Independent agreement
+N0065,NeMo-RL,NVIDIA-NeMo/RL,3280,Yes,Yes,Yes,,Independent agreement
+N0068,NeMo-RL,NVIDIA-NeMo/RL,3314,No,No,No,Criterion 1,Independent agreement
+N0069,NeMo-RL,NVIDIA-NeMo/RL,3322,Yes,Yes,Yes,,Independent agreement
+N0073,NeMo-RL,NVIDIA-NeMo/RL,3476,Yes,Yes,Yes,,Independent agreement
+N0082,NeMo-RL,NVIDIA-NeMo/RL,3934,No,No,No,Criterion 1,Independent agreement
+N0083,NeMo-RL,NVIDIA-NeMo/RL,3954,No,No,No,Criterion 1,Independent agreement
+N0084,NeMo-RL,NVIDIA-NeMo/RL,4034,Yes,Yes,Yes,,Independent agreement
+W0020,NeMo-RL,NVIDIA-NeMo/RL,1074,No,No,No,Criterion 1,Independent agreement

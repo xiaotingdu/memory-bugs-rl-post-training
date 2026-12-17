@@ -1,0 +1,28 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "codes"
+ ],
+ "properties": {
+  "codes": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "code",
+     "quote"
+    ],
+    "properties": {
+     "code": {
+      "type": "string"
+     },
+     "quote": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

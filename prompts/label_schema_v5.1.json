@@ -1,0 +1,214 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "category",
+  "category_reason",
+  "memory_types",
+  "temporal",
+  "temporal_reason",
+  "failure",
+  "stage",
+  "stage_reason",
+  "component",
+  "component_reason",
+  "scenarios",
+  "diag_repro",
+  "diag_series",
+  "diag_origin",
+  "diag_tool",
+  "diag_reason",
+  "config_items",
+  "workarounds",
+  "growth_quote"
+ ],
+ "properties": {
+  "category": {
+   "type": "string",
+   "enum": [
+    "内存缺陷",
+    "配置或容量问题",
+    "内存优化",
+    "与内存无关",
+    "无法判断"
+   ]
+  },
+  "category_reason": {
+   "type": "string"
+  },
+  "memory_types": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "GPU 显存",
+     "主机内存",
+     "锁页内存",
+     "进程间共享内存",
+     "KV 缓存",
+     "未说明"
+    ]
+   }
+  },
+  "temporal": {
+   "type": "string",
+   "enum": [
+    "累积",
+    "一次性峰值",
+    "固定的过量占用",
+    "无法判断",
+    "不适用"
+   ]
+  },
+  "temporal_reason": {
+   "type": "string"
+  },
+  "failure": {
+   "type": "string",
+   "enum": [
+    "显存或内存耗尽报错",
+    "被系统终止",
+    "挂起或超时",
+    "结果错误",
+    "性能下降",
+    "未失效",
+    "未说明",
+    "不适用"
+   ]
+  },
+  "stage": {
+   "type": "string",
+   "enum": [
+    "交接：权重同步与重分片",
+    "交接：休眠与唤醒",
+    "交接：卸载与加载",
+    "交接：训练与生成的切换",
+    "生成内部",
+    "训练前向与反向",
+    "优化器更新",
+    "检查点",
+    "初始化与模型加载",
+    "奖励计算",
+    "数据处理与传输",
+    "推理服务请求",
+    "其他或未说明",
+    "不适用"
+   ]
+  },
+  "stage_reason": {
+   "type": "string"
+  },
+  "component": {
+   "type": "string",
+   "enum": [
+    "显存与内存分配管理",
+    "推理引擎调度与执行",
+    "模型实现与权重加载",
+    "算子内核与注意力后端",
+    "训练器与训练引擎",
+    "训推同步与卸载休眠",
+    "分布式通信与并行",
+    "数据处理与传输",
+    "测试文档与依赖配置",
+    "框架外部代码",
+    "上游依赖",
+    "记录中未说明",
+    "其他",
+    "不适用"
+   ]
+  },
+  "component_reason": {
+   "type": "string"
+  },
+  "scenarios": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "训推同置",
+     "训推分离",
+     "卸载开启",
+     "休眠模式",
+     "LoRA",
+     "多轮或智能体推理",
+     "视觉语言模型",
+     "MoE",
+     "后端：FSDP",
+     "后端：FSDP2",
+     "后端：Megatron",
+     "后端：DeepSpeed",
+     "推理引擎：vLLM",
+     "推理引擎：SGLang",
+     "非 NVIDIA 硬件"
+    ]
+   }
+  },
+  "diag_repro": {
+   "type": "string",
+   "enum": [
+    "是",
+    "否",
+    "不适用"
+   ]
+  },
+  "diag_series": {
+   "type": "string",
+   "enum": [
+    "是",
+    "否",
+    "不适用"
+   ]
+  },
+  "diag_origin": {
+   "type": "string",
+   "enum": [
+    "是",
+    "否",
+    "不适用"
+   ]
+  },
+  "diag_tool": {
+   "type": "string",
+   "enum": [
+    "是",
+    "否",
+    "不适用"
+   ]
+  },
+  "diag_reason": {
+   "type": "string"
+  },
+  "config_items": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "批量与序列长度",
+     "显存利用率参数",
+     "卸载开关",
+     "并行度",
+     "分配器参数",
+     "KV 缓存大小",
+     "其他"
+    ]
+   }
+  },
+  "workarounds": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "减小批量或序列长度",
+     "开启卸载或梯度检查点",
+     "调整显存利用率",
+     "设置分配器参数",
+     "定期重启",
+     "更换依赖版本"
+    ]
+   }
+  },
+  "growth_quote": {
+   "type": "string"
+  }
+ }
+}

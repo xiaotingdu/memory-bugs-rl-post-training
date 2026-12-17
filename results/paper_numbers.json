@@ -1,0 +1,969 @@
+{
+ "collection": {
+  "veRL": {
+   "pull_requests": 5210,
+   "merged": 3113,
+   "keyword_selected": 164,
+   "candidates": 164
+  },
+  "NeMo-RL": {
+   "pull_requests": 3344,
+   "merged": 1947,
+   "keyword_selected": 92,
+   "candidates": 88
+  },
+  "TRL": {
+   "pull_requests": 4727,
+   "merged": 3536,
+   "keyword_selected": 117,
+   "candidates": 117
+  },
+  "total": {
+   "pull_requests": 13281,
+   "merged": 8596,
+   "keyword_selected": 373,
+   "candidates": 369
+  }
+ },
+ "keyword_groups": {
+  "Out of memory": {
+   "candidates": 149,
+   "memory_bugs": 72
+  },
+  "Memory usage": {
+   "candidates": 244,
+   "memory_bugs": 54
+  },
+  "PyTorch memory API": {
+   "candidates": 63,
+   "memory_bugs": 17
+  },
+  "Leak": {
+   "candidates": 15,
+   "memory_bugs": 10
+  },
+  "Growing memory": {
+   "candidates": 28,
+   "memory_bugs": 8
+  },
+  "Fragmentation": {
+   "candidates": 12,
+   "memory_bugs": 6
+  },
+  "KV cache": {
+   "candidates": 11,
+   "memory_bugs": 1
+  }
+ },
+ "model_filtering": {
+  "candidates": 369,
+  "agree": 343,
+  "both_keep": 112,
+  "kappa": 0.84,
+  "kept": 128
+ },
+ "annotator_filtering": {
+  "judged": 128,
+  "memory_bugs": 91,
+  "decided_by": {
+   "Independent agreement": 108,
+   "Discussion": 12,
+   "Third researcher": 8
+  },
+  "excluded_by_criterion": {
+   "Criterion 1": 24,
+   "Criterion 2": 4,
+   "Criterion 3": 4,
+   "Criterion 1 and another criterion": 2,
+   "A: Criterion 1; B: Criterion 1 and another criterion": 1,
+   "A: Criterion 1 and another criterion; B: Criterion 1": 1,
+   "A: Criterion 2; B: Criterion 1 and another criterion": 1
+  },
+  "memory_bugs_by_framework": {
+   "veRL": 43,
+   "TRL": 24,
+   "NeMo-RL": 24
+  }
+ },
+ "rq1": {
+  "root_cause": {
+   "API misuse": {
+    "k": 32,
+    "n": 91,
+    "pct": 35.2
+   },
+   "Incorrect algorithm implementation": {
+    "k": 27,
+    "n": 91,
+    "pct": 29.7
+   },
+   "Misconfiguration": {
+    "k": 16,
+    "n": 91,
+    "pct": 17.6
+   },
+   "Environment incompatibility": {
+    "k": 6,
+    "n": 91,
+    "pct": 6.6
+   },
+   "API incompatibility": {
+    "k": 4,
+    "n": 91,
+    "pct": 4.4
+   },
+   "Type issue": {
+    "k": 3,
+    "n": 91,
+    "pct": 3.3
+   },
+   "Unknown": {
+    "k": 1,
+    "n": 91,
+    "pct": 1.1
+   },
+   "Concurrency issue": {
+    "k": 1,
+    "n": 91,
+    "pct": 1.1
+   },
+   "Dependency defect": {
+    "k": 1,
+    "n": 91,
+    "pct": 1.1
+   }
+  },
+  "top_three": {
+   "k": 75,
+   "n": 91,
+   "pct": 82.4
+  },
+  "by_framework": {
+   "veRL": {
+    "Incorrect algorithm implementation": 17,
+    "API misuse": 15,
+    "Environment incompatibility": 4,
+    "Type issue": 3,
+    "Misconfiguration": 2,
+    "Dependency defect": 1,
+    "API incompatibility": 1
+   },
+   "NeMo-RL": {
+    "Misconfiguration": 8,
+    "Incorrect algorithm implementation": 7,
+    "API misuse": 5,
+    "API incompatibility": 3,
+    "Environment incompatibility": 1
+   },
+   "TRL": {
+    "API misuse": 12,
+    "Misconfiguration": 6,
+    "Incorrect algorithm implementation": 3,
+    "Unknown": 1,
+    "Concurrency issue": 1,
+    "Environment incompatibility": 1
+   }
+  },
+  "by_stage": {
+   "Training": {
+    "Incorrect algorithm implementation": 11,
+    "API misuse": 9,
+    "Unknown": 1,
+    "Concurrency issue": 1,
+    "Type issue": 1,
+    "Environment incompatibility": 1
+   },
+   "Handoff": {
+    "API misuse": 10,
+    "Incorrect algorithm implementation": 9,
+    "Environment incompatibility": 3,
+    "Misconfiguration": 1,
+    "API incompatibility": 1
+   },
+   "Tests": {
+    "Misconfiguration": 12,
+    "API misuse": 4,
+    "API incompatibility": 2,
+    "Incorrect algorithm implementation": 1
+   },
+   "Initialization": {
+    "API misuse": 6,
+    "Incorrect algorithm implementation": 3,
+    "Type issue": 1,
+    "Dependency defect": 1,
+    "API incompatibility": 1
+   },
+   "Unknown": {
+    "Environment incompatibility": 2,
+    "Misconfiguration": 2,
+    "Type issue": 1,
+    "Incorrect algorithm implementation": 1
+   },
+   "Generation": {
+    "Incorrect algorithm implementation": 2
+   },
+   "Other": {
+    "API misuse": 2
+   },
+   "Checkpointing": {
+    "Misconfiguration": 1,
+    "API misuse": 1
+   }
+  },
+  "misconfiguration_in_tests": {
+   "k": 12,
+   "n": 19,
+   "pct": 63.2
+  }
+ },
+ "rq2": {
+  "symptom": {
+   "Out of memory": {
+    "k": 74,
+    "n": 91,
+    "pct": 81.3
+   },
+   "High memory usage": {
+    "k": 27,
+    "n": 91,
+    "pct": 29.7
+   },
+   "Memory retained after use": {
+    "k": 25,
+    "n": 91,
+    "pct": 27.5
+   },
+   "Ineffective mitigation": {
+    "k": 22,
+    "n": 91,
+    "pct": 24.2
+   },
+   "Memory spike": {
+    "k": 14,
+    "n": 91,
+    "pct": 15.4
+   },
+   "Memory leak": {
+    "k": 12,
+    "n": 91,
+    "pct": 13.2
+   },
+   "Interrupted run": {
+    "k": 9,
+    "n": 91,
+    "pct": 9.9
+   },
+   "Limited functionality": {
+    "k": 7,
+    "n": 91,
+    "pct": 7.7
+   },
+   "Workload-dependent growth": {
+    "k": 6,
+    "n": 91,
+    "pct": 6.6
+   },
+   "Other": {
+    "k": 3,
+    "n": 91,
+    "pct": 3.3
+   },
+   "Unknown": {
+    "k": 1,
+    "n": 91,
+    "pct": 1.1
+   }
+  },
+  "out_of_memory_only": 27,
+  "out_of_memory_co_symptoms": {
+   "High memory usage": 20,
+   "Memory retained after use": 16,
+   "Ineffective mitigation": 14,
+   "Memory spike": 12,
+   "Memory leak": 10,
+   "Interrupted run": 8,
+   "Limited functionality": 5,
+   "Workload-dependent growth": 4,
+   "Other": 2
+  },
+  "out_of_memory_root_causes": {
+   "API misuse": 23,
+   "Incorrect algorithm implementation": 23,
+   "Misconfiguration": 15,
+   "API incompatibility": 4,
+   "Environment incompatibility": 4,
+   "Type issue": 3,
+   "Unknown": 1,
+   "Dependency defect": 1
+  },
+  "out_of_memory_fault_patterns": {
+   "Untimely release": 23,
+   "Unnecessary allocation": 23,
+   "Oversized allocation": 16,
+   "Disabled memory saving": 9,
+   "Unknown": 3
+  },
+  "retained_after_use_at_handoff": {
+   "k": 11,
+   "n": 25,
+   "pct": 44.0
+  }
+ },
+ "rq3": {
+  "stage": {
+   "Training": {
+    "k": 24,
+    "n": 91,
+    "pct": 26.4
+   },
+   "Handoff": {
+    "k": 24,
+    "n": 91,
+    "pct": 26.4
+   },
+   "Tests": {
+    "k": 19,
+    "n": 91,
+    "pct": 20.9
+   },
+   "Initialization": {
+    "k": 12,
+    "n": 91,
+    "pct": 13.2
+   },
+   "Unknown": {
+    "k": 6,
+    "n": 91,
+    "pct": 6.6
+   },
+   "Generation": {
+    "k": 2,
+    "n": 91,
+    "pct": 2.2
+   },
+   "Other": {
+    "k": 2,
+    "n": 91,
+    "pct": 2.2
+   },
+   "Checkpointing": {
+    "k": 2,
+    "n": 91,
+    "pct": 2.2
+   }
+  },
+  "by_framework": {
+   "veRL": {
+    "Handoff": 17,
+    "Training": 11,
+    "Initialization": 9,
+    "Unknown": 3,
+    "Other": 1,
+    "Generation": 1,
+    "Checkpointing": 1
+   },
+   "NeMo-RL": {
+    "Tests": 8,
+    "Handoff": 6,
+    "Training": 5,
+    "Initialization": 2,
+    "Unknown": 2,
+    "Checkpointing": 1
+   },
+   "TRL": {
+    "Tests": 11,
+    "Training": 8,
+    "Handoff": 1,
+    "Generation": 1,
+    "Other": 1,
+    "Initialization": 1,
+    "Unknown": 1
+   }
+  },
+  "handoff_per_1000_merged": {
+   "veRL": 5.5,
+   "NeMo-RL": 3.1,
+   "TRL": 0.3
+  },
+  "switch_direction": {
+   "Training to generation": 14,
+   "Not stated": 7,
+   "Generation to training": 2,
+   "First switch after initialization": 1
+  },
+  "placement": {
+   "Not stated": 16,
+   "Shared GPUs": 7,
+   "Separate GPUs": 1
+  }
+ },
+ "rq4": {
+  "by_handoff_point": {
+   "Offloading and reloading": {
+    "n": 11,
+    "fault_pattern": {
+     "Untimely release": 9,
+     "Disabled memory saving": 1,
+     "Unnecessary allocation": 1
+    },
+    "fix_pattern": {
+     "Explicit release": 10,
+     "Allocation avoidance": 1
+    },
+    "root_cause": {
+     "Incorrect algorithm implementation": 5,
+     "API misuse": 4,
+     "Environment incompatibility": 2
+    },
+    "switch_direction": {
+     "Not stated": 5,
+     "Training to generation": 5,
+     "Generation to training": 1
+    },
+    "symptom_stage": {
+     "During the handoff": 8,
+     "Next generation": 2,
+     "Next training": 1
+    },
+    "placement": {
+     "Not stated": 6,
+     "Shared GPUs": 4,
+     "Separate GPUs": 1
+    },
+    "reporting_system": {
+     "Trainer": 9,
+     "Inference engine": 2
+    },
+    "holding_system": {
+     "Trainer": 11
+    }
+   },
+   "Weight synchronization and resharding": {
+    "n": 5,
+    "fault_pattern": {
+     "Unnecessary allocation": 4,
+     "Untimely release": 1
+    },
+    "fix_pattern": {
+     "Allocation avoidance": 3,
+     "Memory-saving option": 1,
+     "Explicit release": 1
+    },
+    "root_cause": {
+     "API misuse": 4,
+     "Incorrect algorithm implementation": 1
+    },
+    "switch_direction": {
+     "Training to generation": 5
+    },
+    "symptom_stage": {
+     "During the handoff": 3,
+     "Not reported": 2
+    },
+    "placement": {
+     "Not stated": 4,
+     "Shared GPUs": 1
+    },
+    "reporting_system": {
+     "Not stated": 4,
+     "Trainer": 1
+    },
+    "holding_system": {
+     "Trainer": 3,
+     "Not stated": 1,
+     "Inference engine": 1
+    }
+   },
+   "Sleep and wake-up": {
+    "n": 5,
+    "fault_pattern": {
+     "Unnecessary allocation": 2,
+     "Disabled memory saving": 2,
+     "Untimely release": 1
+    },
+    "fix_pattern": {
+     "Memory-saving option": 3,
+     "Explicit release": 2
+    },
+    "root_cause": {
+     "Incorrect algorithm implementation": 2,
+     "Misconfiguration": 1,
+     "API incompatibility": 1,
+     "Environment incompatibility": 1
+    },
+    "switch_direction": {
+     "Training to generation": 3,
+     "Not stated": 1,
+     "Generation to training": 1
+    },
+    "symptom_stage": {
+     "During the handoff": 3,
+     "Not reported": 1,
+     "Next training": 1
+    },
+    "placement": {
+     "Not stated": 3,
+     "Shared GPUs": 2
+    },
+    "reporting_system": {
+     "Inference engine": 3,
+     "Not stated": 1,
+     "Trainer": 1
+    },
+    "holding_system": {
+     "Inference engine": 5
+    }
+   },
+   "Cache release": {
+    "n": 3,
+    "fault_pattern": {
+     "Untimely release": 3
+    },
+    "fix_pattern": {
+     "Explicit release": 3
+    },
+    "root_cause": {
+     "API misuse": 2,
+     "Incorrect algorithm implementation": 1
+    },
+    "switch_direction": {
+     "Training to generation": 1,
+     "First switch after initialization": 1,
+     "Not stated": 1
+    },
+    "symptom_stage": {
+     "During the handoff": 2,
+     "Not reported": 1
+    },
+    "placement": {
+     "Not stated": 3
+    },
+    "reporting_system": {
+     "Inference engine": 2,
+     "Not stated": 1
+    },
+    "holding_system": {
+     "Trainer": 2,
+     "Not stated": 1
+    }
+   }
+  },
+  "symptom_stage": {
+   "During the handoff": 16,
+   "Not reported": 4,
+   "Next training": 2,
+   "Next generation": 2
+  },
+  "holding_system": {
+   "Trainer": 16,
+   "Inference engine": 6,
+   "Not stated": 2
+  },
+  "both_systems_determined": 17,
+  "systems_differ": [
+   "NeMo-RL 1159",
+   "NeMo-RL 3322",
+   "veRL 575",
+   "veRL 6456"
+  ],
+  "holding_when_engine_reports": {
+   "Trainer": 3,
+   "Inference engine": 3,
+   "Not stated": 1
+  }
+ },
+ "rq5": {
+  "fault_pattern": {
+   "Untimely release": {
+    "k": 31,
+    "n": 91,
+    "pct": 34.1
+   },
+   "Unnecessary allocation": {
+    "k": 27,
+    "n": 91,
+    "pct": 29.7
+   },
+   "Oversized allocation": {
+    "k": 17,
+    "n": 91,
+    "pct": 18.7
+   },
+   "Disabled memory saving": {
+    "k": 12,
+    "n": 91,
+    "pct": 13.2
+   },
+   "Other": {
+    "k": 1,
+    "n": 91,
+    "pct": 1.1
+   },
+   "Unknown": {
+    "k": 3,
+    "n": 91,
+    "pct": 3.3
+   }
+  },
+  "fault_pattern_by_group": {
+   "veRL": {
+    "Untimely release": 17,
+    "Unnecessary allocation": 15,
+    "Oversized allocation": 4,
+    "Disabled memory saving": 6,
+    "Other": 0,
+    "Unknown": 1,
+    "n": 43
+   },
+   "NeMo-RL": {
+    "Untimely release": 7,
+    "Unnecessary allocation": 4,
+    "Oversized allocation": 7,
+    "Disabled memory saving": 5,
+    "Other": 0,
+    "Unknown": 1,
+    "n": 24
+   },
+   "TRL": {
+    "Untimely release": 7,
+    "Unnecessary allocation": 8,
+    "Oversized allocation": 6,
+    "Disabled memory saving": 1,
+    "Other": 1,
+    "Unknown": 1,
+    "n": 24
+   },
+   "Total": {
+    "Untimely release": 31,
+    "Unnecessary allocation": 27,
+    "Oversized allocation": 17,
+    "Disabled memory saving": 12,
+    "Other": 1,
+    "Unknown": 3,
+    "n": 91
+   },
+   "Handoff": {
+    "Untimely release": 14,
+    "Unnecessary allocation": 7,
+    "Oversized allocation": 0,
+    "Disabled memory saving": 3,
+    "Other": 0,
+    "Unknown": 0,
+    "n": 24
+   }
+  },
+  "fault_x_fix": {
+   "Untimely release": {
+    "Explicit release": 31,
+    "Allocation avoidance": 0,
+    "Size adjustment": 0,
+    "Memory-saving option": 0,
+    "Other": 0
+   },
+   "Unnecessary allocation": {
+    "Explicit release": 1,
+    "Allocation avoidance": 22,
+    "Size adjustment": 0,
+    "Memory-saving option": 4,
+    "Other": 0
+   },
+   "Oversized allocation": {
+    "Explicit release": 0,
+    "Allocation avoidance": 3,
+    "Size adjustment": 14,
+    "Memory-saving option": 0,
+    "Other": 0
+   },
+   "Disabled memory saving": {
+    "Explicit release": 2,
+    "Allocation avoidance": 0,
+    "Size adjustment": 0,
+    "Memory-saving option": 10,
+    "Other": 0
+   },
+   "Other": {
+    "Explicit release": 0,
+    "Allocation avoidance": 0,
+    "Size adjustment": 0,
+    "Memory-saving option": 0,
+    "Other": 1
+   },
+   "Unknown": {
+    "Explicit release": 0,
+    "Allocation avoidance": 1,
+    "Size adjustment": 0,
+    "Memory-saving option": 1,
+    "Other": 1
+   }
+  },
+  "fix_pattern": {
+   "Explicit release": 34,
+   "Allocation avoidance": 26,
+   "Memory-saving option": 15,
+   "Size adjustment": 14,
+   "Other": 2
+  },
+  "fix_corresponds_to_fault": {
+   "k": 77,
+   "n": 87,
+   "pct": 88.5
+  },
+  "oversized_in_tests": {
+   "k": 10,
+   "n": 17,
+   "pct": 58.8
+  },
+  "allocate_more_than_needed": {
+   "n": {
+    "k": 44,
+    "n": 91,
+    "pct": 48.4
+   },
+   "with_leak_retained_or_growth": 7,
+   "out_of_memory_without_these": 35
+  }
+ },
+ "table7_stage_by_pattern": {
+  "Initialization": {
+   "Untimely release": {
+    "all": 5,
+    "out_of_memory": 1
+   },
+   "Unnecessary allocation": {
+    "all": 3,
+    "out_of_memory": 2
+   },
+   "Oversized allocation": {
+    "all": 2,
+    "out_of_memory": 2
+   },
+   "Disabled memory saving": {
+    "all": 1,
+    "out_of_memory": 1
+   },
+   "Other or unknown": {
+    "all": 1,
+    "out_of_memory": 1
+   }
+  },
+  "Generation": {
+   "Untimely release": {
+    "all": 1,
+    "out_of_memory": 1
+   },
+   "Unnecessary allocation": {
+    "all": 0,
+    "out_of_memory": 0
+   },
+   "Oversized allocation": {
+    "all": 1,
+    "out_of_memory": 1
+   },
+   "Disabled memory saving": {
+    "all": 0,
+    "out_of_memory": 0
+   },
+   "Other or unknown": {
+    "all": 0,
+    "out_of_memory": 0
+   }
+  },
+  "Training": {
+   "Untimely release": {
+    "all": 7,
+    "out_of_memory": 6
+   },
+   "Unnecessary allocation": {
+    "all": 11,
+    "out_of_memory": 9
+   },
+   "Oversized allocation": {
+    "all": 2,
+    "out_of_memory": 1
+   },
+   "Disabled memory saving": {
+    "all": 3,
+    "out_of_memory": 2
+   },
+   "Other or unknown": {
+    "all": 1,
+    "out_of_memory": 1
+   }
+  },
+  "Handoff": {
+   "Untimely release": {
+    "all": 14,
+    "out_of_memory": 12
+   },
+   "Unnecessary allocation": {
+    "all": 7,
+    "out_of_memory": 7
+   },
+   "Oversized allocation": {
+    "all": 0,
+    "out_of_memory": 0
+   },
+   "Disabled memory saving": {
+    "all": 3,
+    "out_of_memory": 2
+   },
+   "Other or unknown": {
+    "all": 0,
+    "out_of_memory": 0
+   }
+  },
+  "Checkpointing": {
+   "Untimely release": {
+    "all": 0,
+    "out_of_memory": 0
+   },
+   "Unnecessary allocation": {
+    "all": 2,
+    "out_of_memory": 2
+   },
+   "Oversized allocation": {
+    "all": 0,
+    "out_of_memory": 0
+   },
+   "Disabled memory saving": {
+    "all": 0,
+    "out_of_memory": 0
+   },
+   "Other or unknown": {
+    "all": 0,
+    "out_of_memory": 0
+   }
+  },
+  "Tests": {
+   "Untimely release": {
+    "all": 3,
+    "out_of_memory": 3
+   },
+   "Unnecessary allocation": {
+    "all": 1,
+    "out_of_memory": 1
+   },
+   "Oversized allocation": {
+    "all": 10,
+    "out_of_memory": 10
+   },
+   "Disabled memory saving": {
+    "all": 3,
+    "out_of_memory": 2
+   },
+   "Other or unknown": {
+    "all": 2,
+    "out_of_memory": 1
+   }
+  },
+  "Other": {
+   "Untimely release": {
+    "all": 0,
+    "out_of_memory": 0
+   },
+   "Unnecessary allocation": {
+    "all": 1,
+    "out_of_memory": 1
+   },
+   "Oversized allocation": {
+    "all": 1,
+    "out_of_memory": 1
+   },
+   "Disabled memory saving": {
+    "all": 0,
+    "out_of_memory": 0
+   },
+   "Other or unknown": {
+    "all": 0,
+    "out_of_memory": 0
+   }
+  },
+  "Unknown": {
+   "Untimely release": {
+    "all": 1,
+    "out_of_memory": 0
+   },
+   "Unnecessary allocation": {
+    "all": 2,
+    "out_of_memory": 1
+   },
+   "Oversized allocation": {
+    "all": 1,
+    "out_of_memory": 1
+   },
+   "Disabled memory saving": {
+    "all": 2,
+    "out_of_memory": 2
+   },
+   "Other or unknown": {
+    "all": 0,
+    "out_of_memory": 0
+   }
+  }
+ },
+ "table8_root_cause_by_pattern": {
+  "API misuse": {
+   "Untimely release": 15,
+   "Unnecessary allocation": 12,
+   "Oversized allocation": 2,
+   "Disabled memory saving": 2,
+   "Other or unknown": 1
+  },
+  "Incorrect algorithm implementation": {
+   "Untimely release": 11,
+   "Unnecessary allocation": 12,
+   "Oversized allocation": 2,
+   "Disabled memory saving": 2,
+   "Other or unknown": 0
+  },
+  "Misconfiguration": {
+   "Untimely release": 0,
+   "Unnecessary allocation": 1,
+   "Oversized allocation": 11,
+   "Disabled memory saving": 4,
+   "Other or unknown": 0
+  },
+  "Environment incompatibility": {
+   "Untimely release": 4,
+   "Unnecessary allocation": 0,
+   "Oversized allocation": 0,
+   "Disabled memory saving": 2,
+   "Other or unknown": 0
+  },
+  "API incompatibility": {
+   "Untimely release": 0,
+   "Unnecessary allocation": 0,
+   "Oversized allocation": 1,
+   "Disabled memory saving": 2,
+   "Other or unknown": 1
+  },
+  "Type issue": {
+   "Untimely release": 0,
+   "Unnecessary allocation": 2,
+   "Oversized allocation": 1,
+   "Disabled memory saving": 0,
+   "Other or unknown": 0
+  },
+  "Unknown": {
+   "Untimely release": 0,
+   "Unnecessary allocation": 0,
+   "Oversized allocation": 0,
+   "Disabled memory saving": 0,
+   "Other or unknown": 1
+  },
+  "Concurrency issue": {
+   "Untimely release": 1,
+   "Unnecessary allocation": 0,
+   "Oversized allocation": 0,
+   "Disabled memory saving": 0,
+   "Other or unknown": 0
+  },
+  "Dependency defect": {
+   "Untimely release": 0,
+   "Unnecessary allocation": 0,
+   "Oversized allocation": 0,
+   "Disabled memory saving": 0,
+   "Other or unknown": 1
+  }
+ }
+}

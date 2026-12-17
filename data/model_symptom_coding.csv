@@ -1,0 +1,142 @@
+bug_id,model,code
+M0096,claude-opus-5-5,训练时内存占用过高
+M0096,gpt-6-astra,内存使用过多
+M0201,claude-opus-5-5,DeepSpeed ZeRO-3 下收集权重生成序列时 CUDA 显存不足报错
+M0201,claude-opus-5-5,训练较大模型（pythia-12b）时 PPO/RLOO 训练在生成阶段崩溃
+M0201,gpt-6-astra,PPO/RLOO 序列生成时发生 CUDA 显存不足错误
+M0221,claude-opus-5-5,每设备仅1个提示、生成数G≥8时即频繁显存溢出(OOM)
+M0221,claude-opus-5-5,每个提示的生成数增加时显存溢出
+M0221,claude-opus-5-5,因显存溢出无法使用更大的生成数或补全长度
+M0221,gpt-6-astra,GRPO 在生成数 G≥8 时尤易出现 OOM，即使每设备批量仅为 1 个提示
+M0283,claude-opus-5-5,显存占用随梯度累积步数增加而增长
+M0283,claude-opus-5-5,beta不为0时内存占用激增
+M0283,gpt-6-astra,内存消耗随梯度累积次数而变化
+M0283,gpt-6-astra,beta != 0 时内存消耗可能突增
+M0333,claude-opus-5-5,CI测试中CUDA显存不足报错（torch.OutOfMemoryError）
+M0333,claude-opus-5-5,多个进程共用同一GPU，申请2.60 GiB时仅剩2.44 GiB空闲
+M0333,gpt-6-astra,CI 中 CUDA 显存不足，申请 2.60 GiB 时仅剩 2.44 GiB 可用
+M0349,claude-opus-5-5,precompute_ref_log_probs=True 时仍加载参考模型完整副本，训练全程留在内存中未被使用
+M0349,claude-opus-5-5,KTO 非 PEFT 模型总是加载参考模型完整副本
+M0349,claude-opus-5-5,precompute_ref_log_probs 本应带来的内存节省失效
+M0349,gpt-6-astra,非 PEFT 模型开启参考概率预计算后，仍在整个训练期间额外占用完整参考模型副本的内存
+M0357,claude-opus-5-5,显存快照中出现带垃圾流ID的未释放CUDA块，约5.70 GB
+M0357,claude-opus-5-5,垃圾流显存块随训练步数单调累积，约每步0.2 GiB
+M0357,claude-opus-5-5,视觉QLoRA训练显存占用偏高，20.3 GB，修复后为13.3 GB
+M0357,gpt-6-astra,垃圾流内存块占用5.70 GB显存
+M0357,gpt-6-astra,垃圾流内存块每步单调累积约0.2 GiB
+M0357,gpt-6-astra,视觉语言训练显存占用20.3 GB，比修复后高7.0 GB
+M0361,claude-opus-5-5,MoE模型打包加编译训练时每个微步泄漏约60个张量，第2步即显存不足
+M0361,claude-opus-5-5,QLoRA训练显存每步增长约0.6 GiB，24 GB显卡上30-40步后显存不足
+M0361,gpt-6-astra,MoE 配合样本打包和 torch.compile 训练时，第 2 步即显存耗尽
+M0361,gpt-6-astra,QLoRA 训练显存每步增长约 0.6 GiB，24 GB GPU 在 30–40 步后显存耗尽
+M0367,claude-opus-5-5,单个微型模型训练测试占用约9 GiB显存
+M0367,claude-opus-5-5,CI中其他并行工作进程显存溢出
+M0367,gpt-6-astra,tiny Gemma4 训练测试占用约 9 GiB GPU 显存
+M0367,gpt-6-astra,CI 中其他工作进程发生内存不足（OOM）
+M0373,claude-opus-5-5,CI测试运行中出现显存不足（OOM）
+M0373,claude-opus-5-5,失败测试重跑时CUDA显存逐次累积（每次约2 GiB，5次重跑后约12 GiB）
+M0373,gpt-6-astra,CI 测试发生内存不足（OOM）
+M0373,gpt-6-astra,CUDA 显存随重跑累积，每次约增加 2 GiB，5 次后达到约 12 GiB
+M0395,claude-opus-5-5,测试间歇性CUDA显存溢出（OutOfMemoryError）
+M0395,claude-opus-5-5,尝试分配1.50 GiB时仅剩1.08 GiB空闲
+M0395,claude-opus-5-5,整个实验测试检查失败，波及无关PR
+M0395,gpt-6-astra,Liger GKD 测试在 T4 运行器上间歇性报内存不足错误
+M0395,gpt-6-astra,慢速测试在首次失败后停止，导致无关 PR 的整个实验性测试检查失败
+M0730,claude-opus-5-5,加载检查点时CPU内存占用过高
+M0730,claude-opus-5-5,CPU内存OOM导致训练崩溃
+M0730,claude-opus-5-5,加载Llama-3.1-405B-Instruct等大模型检查点时CPU内存OOM
+M0730,gpt-6-astra,加载检查点时CPU内存占用过高
+M0730,gpt-6-astra,加载Llama-3.1-405B-Instruct等大型模型检查点时CPU内存耗尽
+M0730,gpt-6-astra,内存耗尽导致训练崩溃
+M0744,claude-opus-5-5,vLLM 唤醒（wake up）时出现 OOM
+M0744,claude-opus-5-5,在 8 张 H800 上运行 72B 模型时出现 OOM
+M0744,gpt-6-astra,在 8 张 H800 上运行 72B 模型时，vLLM 唤醒发生 OOM
+M0843,claude-opus-5-5,多轮RL首轮迭代重分片阶段显存溢出
+M0843,claude-opus-5-5,示例脚本run_qwen2.5-3b_gsm8k_multiturn无法运行
+M0843,gpt-6-astra,多轮强化学习首次迭代在重分片阶段内存不足，示例无法运行
+M0880,claude-opus-5-5,混合引擎下Megatron训练时偶发显存溢出(OOM)
+M0880,claude-opus-5-5,显存缓存占用有时高达30GB
+M0880,gpt-6-astra,缓存有时占用高达30GB显存
+M0880,gpt-6-astra,混合引擎运行时出现显存不足（OOM）
+M0912,claude-opus-5-5,大规模模型GRPO训练rollout阶段出现OOM错误
+M0912,claude-opus-5-5,rollout生成期间峰值显存占用过高
+M0912,gpt-6-astra,使用256张H100对DeepSeek-V3 671B进行SGLang GRPO训练时出现OOM错误
+M0933,claude-opus-5-5,使用 sglang 运行视觉语言模型时内存溢出（OOM）
+M0933,gpt-6-astra,视觉语言模型（VLM）出现内存不足（OOM）
+M0994,claude-opus-5-5,专家并行度大于1时rollout唤醒阶段显存溢出(OOM)
+M0994,claude-opus-5-5,sleep_level=1时唤醒阶段抛出OutOfMemoryError
+M0994,gpt-6-astra,ep > 1 时唤醒阶段出现内存不足（OOM）
+M1050,claude-opus-5-5,开启 user_trainer_do_validate 模式时同步权重发生 OOM
+M1050,claude-opus-5-5,megatron+vLLM 运行时进程报错
+M1050,gpt-6-astra,启用 user_trainer_do_validate 模式时 Megatron 权重同步发生内存不足（OOM）
+M1091,claude-opus-5-5,与FSDP同卡部署的vLLM在启动时显存不足(OOM)
+M1091,claude-opus-5-5,vLLM未通过gpu_memory_utilization检查
+M1091,gpt-6-astra,与 FSDP 共用 GPU 时 vLLM 启动即显存不足
+M1091,gpt-6-astra,vLLM 显存利用率检查失败
+M1092,claude-opus-5-5,启用参数卸载时，仅前向模式下模型参数仍留在GPU上
+M1092,claude-opus-5-5,推理/rollout工作进程GPU显存占用不必要地增加
+M1092,gpt-6-astra,启用参数卸载的仅前向推理/rollout工作进程仍产生不必要的GPU显存占用
+M1093,claude-opus-5-5,启用LoRA时卸载后冻结参数仍留在GPU上
+M1093,claude-opus-5-5,更新权重时加载全部参数导致多占GPU显存
+M1093,gpt-6-astra,启用 LoRA 时 DDP 未卸载 requires_grad 为 false 的参数
+M1192,claude-opus-5-5,参考模型卸载到CPU后NPU显存泄漏约4GB
+M1192,claude-opus-5-5,参考模型卸载到CPU后GPU显存泄漏1~2GB
+M1192,claude-opus-5-5,卸载大模型时GPU显存出现短暂峰值，可能导致OOM被杀
+M1192,gpt-6-astra,NPU 上观察到约 4GB 显存泄漏
+M1192,gpt-6-astra,GPU 上观察到 1～2GB 显存泄漏
+M1192,gpt-6-astra,大模型卸载时 GPU 显存短时激增，可能触发 OOM 终止
+M1196,claude-opus-5-5,首个训练步FSDP反向传播时CUDA显存溢出
+M1196,claude-opus-5-5,rollout睡眠后其他DP分片的模型权重仍占用GPU显存
+M1196,gpt-6-astra,HYBRID模式下以DP=8训练20B模型时，首次反向传播即报CUDA显存不足
+M1219,claude-opus-5-5,训练（反向）阶段GPU显存随微批次逐批增长，每批约+0.27 GiB
+M1219,claude-opus-5-5,LoRA加长序列时首次update_actor在80GB GPU上必然OOM
+M1219,claude-opus-5-5,"显存快照显示每个训练微批次常驻一对[total_nnz, hidden] bf16张量"
+M1219,gpt-6-astra,训练反向传播阶段每个微批次显存占用增加约0.27 GiB
+M1219,gpt-6-astra,LoRA长序列训练在80GB GPU上首次更新actor即显存不足
+M1223,claude-opus-5-5,SGLang 权重同步期间出现 CUDA OOM
+M1223,claude-opus-5-5,克隆多 GiB 张量时峰值显存瞬时翻倍
+M1223,claude-opus-5-5,大型 MoE 模型融合权重同步时 OOM
+M1223,gpt-6-astra,SGLang 的 actor→rollout 权重同步期间出现 CUDA OOM
+M1223,gpt-6-astra,单个多 GiB 权重张量的显存占用瞬时翻倍
+M1258,claude-opus-5-5,高 rollout_n 下 actor 更新阶段 GPU 显存溢出
+M1258,claude-opus-5-5,第 1 步 actor 更新时报 HSA_STATUS_ERROR_OUT_OF_RESOURCES 错误
+M1258,claude-opus-5-5,Ulysses SP、参数/优化器卸载、调低显存利用率等配置手段都无法缓解显存溢出
+M1258,gpt-6-astra,GPU 常驻显存占用随 mini-batch 的 token 数增长
+M1258,gpt-6-astra,rollout_n=32 时第 1 步 actor 更新发生 OOM，报资源不足错误
+M1349,claude-opus-5-5,恢复KV缓存时非主导rank发生显存不足(OOM)
+M1349,gpt-6-astra,恢复 KV 缓存时非主导 rank 出现内存不足（OOM）
+N0002,claude-opus-5-5,vLLM生成期间HF策略进程卸载后仍残留较多GPU显存
+N0002,claude-opus-5-5,单GPU时生成阶段HfPolicyWorker仍占用约7.4GB显存
+N0002,claude-opus-5-5,8B模型在8k上下文长度下训练显存溢出（OOM）
+N0002,gpt-6-astra,生成阶段 HFPolicyWorker 仍占用较高显存（7398MiB）
+N0002,gpt-6-astra,8B 模型在 8k 上下文长度下未使用 FSDP CPU 卸载时发生 OOM
+N0005,claude-opus-5-5,70B大模型运行时CPU内存溢出(OOM)
+N0005,gpt-6-astra,70B 模型出现 CPU 内存不足（OOM）
+N0009,claude-opus-5-5,序列长度16k/24k训练deepscaler1.5b时显存溢出(OOM)
+N0009,claude-opus-5-5,性能回归：24k序列需要4个节点运行，原先只需1个节点
+N0009,gpt-6-astra,Deepscaler 1.5B 在序列长度为 16k 或 24k 时内存不足（OOM）
+N0009,gpt-6-astra,24k 配置所需节点数从 1 个增加到 4 个
+N0017,claude-opus-5-5,第二个训练步的 rollout 刚开始时容易出现内存不足（OOM）
+N0017,gpt-6-astra,训练在第二步 rollout 开始时容易发生内存不足（OOM）
+N0031,claude-opus-5-5,GB200上DeepSeek共置基准测试在refit阶段意外OOM
+N0031,gpt-6-astra,GB200 上 DeepSeek 共置基准测试在 refit 阶段意外发生 OOM
+N0036,claude-opus-5-5,长序列训练时 GPU 显存溢出（OOM）
+N0036,claude-opus-5-5,序列长度不足 65K 时即出现 OOM
+N0036,gpt-6-astra,长序列触发内存不足（OOM），最大无 OOM 序列长度不足 65K
+N0037,claude-opus-5-5,长序列或大词表时 DPO 训练与参考模型 logprob 计算出现显存溢出（OOM）
+N0037,claude-opus-5-5,DPO 可训练的上下文窗口受限于不足 30K
+N0037,gpt-6-astra,DPO 训练在长序列或大词表下出现内存不足（OOM）错误
+N0040,claude-opus-5-5,出现内存不足（OOM）问题，由此前的 PR #2249 引入
+N0040,gpt-6-astra,内存不足（OOM）
+N0042,claude-opus-5-5,DeepSeek 32n4g 性能基准测试出现内存不足（OOM）
+N0042,gpt-6-astra,DeepSeek 32n4g 基准测试出现内存不足（OOM）
+N0043,claude-opus-5-5,运行grpo-dapomath17k-dsv3-32n4g-megatron测试配方时出现内存溢出(OOM)
+N0043,gpt-6-astra,grpo-dapomath17k-dsv3-32n4g-megatron 测试出现内存不足（OOM）
+N0065,claude-opus-5-5,vLLM唤醒时CuMemAllocator报CUDA显存不足错误
+N0065,claude-opus-5-5,运行数十个训练步后才在唤醒阶段发生OOM
+N0065,claude-opus-5-5,OOM后训练步停滞，作业因Slurm时限被报告为超时
+N0065,gpt-6-astra,H100 两种 fp8-rollouts 分别在第 74、87 步唤醒时显存不足
+N0065,gpt-6-astra,显存不足后训练步停滞，作业达到 Slurm 时限并报告超时
+N0083,claude-opus-5-5,Ray驱动节点内存溢出(OOM)
+N0083,claude-opus-5-5,收集megatron工作进程logprob结果时Ray驱动内存被放大
+N0083,gpt-6-astra,收集 logprob 计算结果时 Ray driver 节点内存不足（OOM）

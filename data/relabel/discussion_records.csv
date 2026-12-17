@@ -1,0 +1,132 @@
+﻿bug_id,framework,repository,pull_request,round,dimension,annotator_a,annotator_b,final,decided_by
+M0221,TRL,huggingface/trl,2776,Calibration 1,symptoms,Out of memory; High memory usage; Workload-dependent growth; Limited functionality,Out of memory,Out of memory; High memory usage,Discussion
+M0221,TRL,huggingface/trl,2776,Calibration 1,stage,Generation,Training,Generation,Discussion
+M0221,TRL,huggingface/trl,2776,Calibration 1,fix_pattern,Allocation avoidance,Size adjustment,Allocation avoidance,Discussion
+M0283,TRL,huggingface/trl,3740,Calibration 1,fault_pattern,Unnecessary allocation,Oversized allocation,Unnecessary allocation,Discussion
+M0395,TRL,huggingface/trl,6103,Calibration 1,root_cause,Environment incompatibility,Misconfiguration,Misconfiguration,Discussion
+M0395,TRL,huggingface/trl,6103,Calibration 1,symptoms,Out of memory; Interrupted run,Out of memory,Out of memory; Interrupted run,Discussion
+M0407,TRL,huggingface/trl,6554,Calibration 1,symptoms,Out of memory; Memory spike,Out of memory,Out of memory; Memory spike,Discussion
+M0435,TRL,huggingface/trl,7380,Calibration 1,root_cause,Environment incompatibility,API misuse,API misuse,Discussion
+M0435,TRL,huggingface/trl,7380,Calibration 1,symptoms,Out of memory; Memory leak; Interrupted run; Other,Out of memory; Memory leak; Interrupted run,Out of memory; Memory leak; Interrupted run,Discussion
+M0802,veRL,verl-project/verl,1766,Calibration 1,root_cause,Environment incompatibility,Incorrect algorithm implementation,Environment incompatibility,Third researcher
+M0802,veRL,verl-project/verl,1766,Calibration 1,symptoms,Memory retained after use; Ineffective mitigation,Memory retained after use,Memory retained after use; Ineffective mitigation,Discussion
+M0802,veRL,verl-project/verl,1766,Calibration 1,fix_pattern,Memory-saving option,Explicit release,Explicit release,Discussion
+M0993,veRL,verl-project/verl,4005,Calibration 1,stage,Generation,Handoff,Generation,Discussion
+M1192,veRL,verl-project/verl,6447,Calibration 1,symptoms,Memory spike; Memory retained after use; Memory leak; Ineffective mitigation,Memory spike; Memory retained after use,Memory spike; Memory retained after use; Memory leak; Ineffective mitigation,Discussion
+N0006,NeMo-RL,NVIDIA-NeMo/RL,658,Calibration 1,root_cause,Environment incompatibility,Misconfiguration,Misconfiguration,Discussion
+N0006,NeMo-RL,NVIDIA-NeMo/RL,658,Calibration 1,symptoms,Out of memory; Limited functionality,Out of memory,Out of memory,Discussion
+N0022,NeMo-RL,NVIDIA-NeMo/RL,1257,Calibration 1,fault_pattern,Untimely release,Disabled memory saving,Disabled memory saving,Discussion
+N0040,NeMo-RL,NVIDIA-NeMo/RL,2285,Calibration 1,root_cause,API misuse,Incorrect algorithm implementation,Incorrect algorithm implementation,Discussion
+N0043,NeMo-RL,NVIDIA-NeMo/RL,2342,Calibration 1,stage,Initialization,Tests,Tests,Discussion
+N0055,NeMo-RL,NVIDIA-NeMo/RL,2883,Calibration 1,symptoms,Out of memory; Memory spike; Workload-dependent growth; Ineffective mitigation,Workload-dependent growth,Out of memory; Memory spike; Workload-dependent growth; Ineffective mitigation,Discussion
+M0317,TRL,huggingface/trl,5069,Calibration 2,symptoms,Out of memory; Memory spike; Workload-dependent growth; Ineffective mitigation,Memory spike; Workload-dependent growth,Out of memory; Memory spike; Workload-dependent growth; Ineffective mitigation,Discussion
+M0317,TRL,huggingface/trl,5069,Calibration 2,stage,Other,Training,Other,Discussion
+M0317,TRL,huggingface/trl,5069,Calibration 2,fix_pattern,Memory-saving option,Allocation avoidance,Allocation avoidance,Discussion
+M0354,TRL,huggingface/trl,5681,Calibration 2,root_cause,API misuse,Incorrect algorithm implementation,API misuse,Discussion
+M0354,TRL,huggingface/trl,5681,Calibration 2,symptoms,Out of memory; Memory retained after use; Memory leak; Ineffective mitigation,Out of memory; Memory leak,Out of memory; Memory retained after use; Memory leak; Ineffective mitigation,Discussion
+M0355,TRL,huggingface/trl,5687,Calibration 2,symptoms,Out of memory; Memory spike,Out of memory,Out of memory; Memory spike,Discussion
+M0373,TRL,huggingface/trl,5776,Calibration 2,symptoms,Out of memory; Memory retained after use; Memory leak; Ineffective mitigation,Out of memory; Memory leak,Out of memory; Memory retained after use; Memory leak; Ineffective mitigation,Discussion
+M0439,TRL,huggingface/trl,7412,Calibration 2,root_cause,API misuse,Misconfiguration,API misuse,Discussion
+M0439,TRL,huggingface/trl,7412,Calibration 2,fault_pattern,Other,Oversized allocation,Other,Discussion
+M0744,veRL,verl-project/verl,987,Calibration 2,fault_pattern,Unnecessary allocation,Untimely release,Unnecessary allocation,Discussion
+M0744,veRL,verl-project/verl,987,Calibration 2,fix_pattern,Explicit release,Allocation avoidance,Explicit release,Discussion
+M0809,veRL,verl-project/verl,1911,Calibration 2,symptoms,Out of memory; High memory usage; Memory spike,Out of memory,Out of memory; High memory usage; Memory spike,Third researcher
+M0809,veRL,verl-project/verl,1911,Calibration 2,fault_pattern,Unnecessary allocation,Untimely release,Unnecessary allocation,Discussion
+M1023,veRL,verl-project/verl,4430,Calibration 2,symptoms,Memory retained after use,Unknown,Unknown,Discussion
+M1131,veRL,verl-project/verl,5814,Calibration 2,stage,Unknown,Initialization,Unknown,Discussion
+M1219,veRL,verl-project/verl,6699,Calibration 2,root_cause,API misuse,Incorrect algorithm implementation,API misuse,Discussion
+M1219,veRL,verl-project/verl,6699,Calibration 2,symptoms,Out of memory; Memory retained after use; Memory leak,Out of memory; Memory leak,Out of memory; Memory retained after use; Memory leak,Discussion
+N0015,NeMo-RL,NVIDIA-NeMo/RL,1109,Calibration 2,root_cause,Incorrect algorithm implementation,API misuse,Incorrect algorithm implementation,Discussion
+N0015,NeMo-RL,NVIDIA-NeMo/RL,1109,Calibration 2,symptoms,Out of memory; Ineffective mitigation,Out of memory,Out of memory; Ineffective mitigation,Discussion
+N0015,NeMo-RL,NVIDIA-NeMo/RL,1109,Calibration 2,fix_pattern,Memory-saving option,Explicit release,Explicit release,Discussion
+N0059,NeMo-RL,NVIDIA-NeMo/RL,2996,Calibration 2,root_cause,Misconfiguration,API incompatibility,Misconfiguration,Discussion
+N0059,NeMo-RL,NVIDIA-NeMo/RL,2996,Calibration 2,symptoms,Out of memory,Out of memory; Interrupted run,Out of memory,Discussion
+N0059,NeMo-RL,NVIDIA-NeMo/RL,2996,Calibration 2,stage,Unknown,Generation,Unknown,Third researcher
+N0059,NeMo-RL,NVIDIA-NeMo/RL,2996,Calibration 2,fix_pattern,Size adjustment,Memory-saving option,Size adjustment,Discussion
+M0176,TRL,huggingface/trl,1865,Formal,root_cause,Unknown,Misconfiguration,Unknown,Discussion
+M0176,TRL,huggingface/trl,1865,Formal,symptoms,Out of memory; Limited functionality,Out of memory,Out of memory; Limited functionality,Discussion
+M0176,TRL,huggingface/trl,1865,Formal,fault_pattern,Unknown,Oversized allocation,Unknown,Discussion
+M0176,TRL,huggingface/trl,1865,Formal,fix_pattern,Memory-saving option,Size adjustment,Memory-saving option,Discussion
+M0201,TRL,huggingface/trl,2557,Formal,symptoms,Out of memory,Unknown,Out of memory,Discussion
+M0201,TRL,huggingface/trl,2557,Formal,stage,Handoff,Generation,Handoff,Discussion
+M0201,TRL,huggingface/trl,2557,Formal,fault_pattern,Unnecessary allocation,Oversized allocation,Unnecessary allocation,Discussion
+M0299,TRL,huggingface/trl,4140,Formal,root_cause,API misuse,Incorrect algorithm implementation,API misuse,Discussion
+M0301,TRL,huggingface/trl,4238,Formal,root_cause,API misuse,Misconfiguration,API misuse,Discussion
+M0301,TRL,huggingface/trl,4238,Formal,symptoms,Out of memory; Memory retained after use,Out of memory,Out of memory; Memory retained after use,Discussion
+M0333,TRL,huggingface/trl,5197,Formal,fault_pattern,Disabled memory saving,Oversized allocation,Disabled memory saving,Discussion
+M0349,TRL,huggingface/trl,5542,Formal,root_cause,API misuse,Incorrect algorithm implementation,API misuse,Discussion
+M0349,TRL,huggingface/trl,5542,Formal,symptoms,High memory usage; Memory retained after use; Ineffective mitigation,Unknown,High memory usage; Memory retained after use; Ineffective mitigation,Discussion
+M0353,TRL,huggingface/trl,5680,Formal,symptoms,Out of memory; High memory usage; Memory spike,Out of memory,Out of memory; High memory usage; Memory spike,Discussion
+M0357,TRL,huggingface/trl,5700,Formal,root_cause,Concurrency issue,API misuse,Concurrency issue,Discussion
+M0357,TRL,huggingface/trl,5700,Formal,symptoms,Memory retained after use; Memory leak; Ineffective mitigation,Memory retained after use; Memory leak,Memory retained after use; Memory leak; Ineffective mitigation,Discussion
+M0361,TRL,huggingface/trl,5730,Formal,symptoms,Out of memory; Memory retained after use; Memory leak; Ineffective mitigation,Out of memory; Memory leak,Out of memory; Memory retained after use; Memory leak; Ineffective mitigation,Discussion
+M0367,TRL,huggingface/trl,5760,Formal,symptoms,Out of memory; High memory usage,Out of memory,Out of memory; High memory usage,Discussion
+M0380,TRL,huggingface/trl,5799,Formal,symptoms,Memory retained after use; Memory leak; Ineffective mitigation; Other,High memory usage,High memory usage; Memory retained after use; Ineffective mitigation; Other,Third researcher
+M0380,TRL,huggingface/trl,5799,Formal,stage,Unknown,Training,Unknown,Third researcher
+M0381,TRL,huggingface/trl,5801,Formal,symptoms,Out of memory; High memory usage; Memory spike,Out of memory,Out of memory; High memory usage; Memory spike,Discussion
+M0681,veRL,verl-project/verl,60,Formal,symptoms,Out of memory; High memory usage; Workload-dependent growth; Interrupted run; Other,Out of memory; Interrupted run,Out of memory; High memory usage; Workload-dependent growth; Interrupted run; Other,Third researcher
+M0681,veRL,verl-project/verl,60,Formal,stage,Other,Training,Training,Third researcher
+M0707,veRL,verl-project/verl,495,Formal,root_cause,API misuse,Incorrect algorithm implementation,Incorrect algorithm implementation,Third researcher
+M0707,veRL,verl-project/verl,495,Formal,symptoms,Out of memory; High memory usage,Out of memory,Out of memory; High memory usage,Discussion
+M0716,veRL,verl-project/verl,575,Formal,root_cause,Incorrect algorithm implementation,API misuse,Incorrect algorithm implementation,Discussion
+M0730,veRL,verl-project/verl,749,Formal,root_cause,Type issue,API misuse,Type issue,Discussion
+M0730,veRL,verl-project/verl,749,Formal,symptoms,Out of memory; High memory usage; Interrupted run,Out of memory; High memory usage,Out of memory; High memory usage; Interrupted run,Discussion
+M0743,veRL,verl-project/verl,986,Formal,root_cause,API misuse,Incorrect algorithm implementation,API misuse,Discussion
+M0743,veRL,verl-project/verl,986,Formal,stage,Other,Generation,Other,Third researcher
+M0788,veRL,verl-project/verl,1629,Formal,symptoms,Out of memory; High memory usage,Unknown,Out of memory; High memory usage,Discussion
+M0827,veRL,verl-project/verl,2105,Formal,root_cause,API misuse,Misconfiguration,API misuse,Discussion
+M0827,veRL,verl-project/verl,2105,Formal,symptoms,Out of memory; High memory usage; Interrupted run; Other,Out of memory; Interrupted run,Out of memory; High memory usage; Interrupted run; Other,Discussion
+M0857,veRL,verl-project/verl,2459,Formal,root_cause,Misconfiguration,Environment incompatibility,Misconfiguration,Discussion
+M0875,veRL,verl-project/verl,2606,Formal,root_cause,Dependency defect,API incompatibility,Dependency defect,Discussion
+M0875,veRL,verl-project/verl,2606,Formal,fault_pattern,Unknown,Unnecessary allocation,Unknown,Discussion
+M0875,veRL,verl-project/verl,2606,Formal,fix_pattern,Unknown,Allocation avoidance,Allocation avoidance,Discussion
+M0900,veRL,verl-project/verl,2908,Formal,symptoms,High memory usage,Unknown,High memory usage,Discussion
+M0900,veRL,verl-project/verl,2908,Formal,fault_pattern,Unnecessary allocation,Oversized allocation,Unnecessary allocation,Discussion
+M0994,veRL,verl-project/verl,4007,Formal,fault_pattern,Disabled memory saving,Untimely release,Disabled memory saving,Discussion
+M0994,veRL,verl-project/verl,4007,Formal,fix_pattern,Memory-saving option,Explicit release,Memory-saving option,Discussion
+M1091,veRL,verl-project/verl,5384,Formal,symptoms,Memory retained after use; Limited functionality,Unknown,Memory retained after use; Limited functionality,Discussion
+M1092,veRL,verl-project/verl,5406,Formal,symptoms,High memory usage; Memory retained after use; Ineffective mitigation,Unknown,High memory usage; Memory retained after use; Ineffective mitigation,Discussion
+M1093,veRL,verl-project/verl,5412,Formal,symptoms,Memory retained after use; Ineffective mitigation,Unknown,Memory retained after use; Ineffective mitigation,Discussion
+M1101,veRL,verl-project/verl,5516,Formal,fault_pattern,Disabled memory saving,Oversized allocation,Disabled memory saving,Discussion
+M1101,veRL,verl-project/verl,5516,Formal,fix_pattern,Memory-saving option,Allocation avoidance,Memory-saving option,Discussion
+M1119,veRL,verl-project/verl,5705,Formal,symptoms,Out of memory; High memory usage,Out of memory,Out of memory,Third researcher
+M1119,veRL,verl-project/verl,5705,Formal,fault_pattern,Unnecessary allocation,Oversized allocation,Unnecessary allocation,Discussion
+M1196,veRL,verl-project/verl,6456,Formal,root_cause,Environment incompatibility,API misuse,Environment incompatibility,Discussion
+M1196,veRL,verl-project/verl,6456,Formal,symptoms,Out of memory; Memory retained after use; Ineffective mitigation,Out of memory; Memory retained after use,Out of memory; Memory retained after use; Ineffective mitigation,Discussion
+M1208,veRL,verl-project/verl,6593,Formal,symptoms,Out of memory; High memory usage; Memory spike,Out of memory,Out of memory; High memory usage; Memory spike,Discussion
+M1212,veRL,verl-project/verl,6635,Formal,symptoms,Out of memory; Memory retained after use; Ineffective mitigation,Unknown,Out of memory; Memory retained after use; Ineffective mitigation,Discussion
+M1253,veRL,verl-project/verl,6952,Formal,root_cause,Incorrect algorithm implementation,API misuse,Incorrect algorithm implementation,Discussion
+M1253,veRL,verl-project/verl,6952,Formal,symptoms,Out of memory; Memory retained after use; Memory leak; Ineffective mitigation,Memory retained after use,Out of memory; Memory retained after use; Memory leak; Ineffective mitigation,Discussion
+M1258,veRL,verl-project/verl,6984,Formal,symptoms,Out of memory; Workload-dependent growth; Memory retained after use; Memory leak; Ineffective mitigation,Out of memory; Workload-dependent growth,Out of memory; Workload-dependent growth; Memory retained after use; Memory leak; Ineffective mitigation,Discussion
+M1264,veRL,verl-project/verl,7055,Formal,symptoms,Out of memory; Memory spike,Out of memory,Out of memory; Memory spike,Discussion
+M1264,veRL,verl-project/verl,7055,Formal,stage,Training,Generation,Unknown,Discussion
+M1307,veRL,verl-project/verl,7458,Formal,root_cause,API misuse,Incorrect algorithm implementation,API misuse,Discussion
+M1307,veRL,verl-project/verl,7458,Formal,symptoms,High memory usage; Memory spike; Limited functionality,High memory usage,High memory usage,Third researcher
+M1307,veRL,verl-project/verl,7458,Formal,fault_pattern,Disabled memory saving,Untimely release,Disabled memory saving,Discussion
+M1320,veRL,verl-project/verl,7539,Formal,root_cause,Incorrect algorithm implementation,API misuse,Incorrect algorithm implementation,Discussion
+M1320,veRL,verl-project/verl,7539,Formal,symptoms,Out of memory; High memory usage,Out of memory,High memory usage,Discussion
+M1320,veRL,verl-project/verl,7539,Formal,stage,Unknown,Other,Unknown,Third researcher
+M1322,veRL,verl-project/verl,7553,Formal,symptoms,Memory spike; Workload-dependent growth; Ineffective mitigation,Unknown,Memory spike; Workload-dependent growth; Ineffective mitigation,Discussion
+M1322,veRL,verl-project/verl,7553,Formal,fix_pattern,Allocation avoidance,Size adjustment,Allocation avoidance,Discussion
+M1354,veRL,verl-project/verl,7874,Formal,root_cause,Environment incompatibility,API misuse,Environment incompatibility,Discussion
+M1354,veRL,verl-project/verl,7874,Formal,symptoms,Out of memory; Memory retained after use; Memory leak; Interrupted run,Unknown,Out of memory; Memory retained after use; Memory leak; Interrupted run,Discussion
+N0002,NeMo-RL,NVIDIA-NeMo/RL,123,Formal,root_cause,Environment incompatibility,Incorrect algorithm implementation,Environment incompatibility,Discussion
+N0002,NeMo-RL,NVIDIA-NeMo/RL,123,Formal,symptoms,Out of memory; High memory usage; Memory retained after use; Ineffective mitigation; Limited functionality,Out of memory; Memory retained after use,Out of memory; High memory usage; Memory retained after use; Ineffective mitigation; Limited functionality,Discussion
+N0003,NeMo-RL,NVIDIA-NeMo/RL,285,Formal,root_cause,API misuse,Incorrect algorithm implementation,API misuse,Discussion
+N0003,NeMo-RL,NVIDIA-NeMo/RL,285,Formal,fix_pattern,Memory-saving option,Allocation avoidance,Memory-saving option,Discussion
+N0008,NeMo-RL,NVIDIA-NeMo/RL,709,Formal,stage,Unknown,Training,Unknown,Discussion
+N0012,NeMo-RL,NVIDIA-NeMo/RL,926,Formal,root_cause,API misuse,Misconfiguration,API misuse,Discussion
+N0012,NeMo-RL,NVIDIA-NeMo/RL,926,Formal,symptoms,Out of memory; High memory usage; Ineffective mitigation; Limited functionality,Out of memory,Out of memory; High memory usage; Ineffective mitigation; Limited functionality,Discussion
+N0018,NeMo-RL,NVIDIA-NeMo/RL,1159,Formal,symptoms,Out of memory; Memory retained after use,Out of memory,Out of memory; Memory retained after use,Discussion
+N0031,NeMo-RL,NVIDIA-NeMo/RL,1715,Formal,stage,Tests,Handoff,Tests,Discussion
+N0051,NeMo-RL,NVIDIA-NeMo/RL,2670,Formal,root_cause,Incorrect algorithm implementation,API misuse,Incorrect algorithm implementation,Discussion
+N0051,NeMo-RL,NVIDIA-NeMo/RL,2670,Formal,symptoms,Out of memory; High memory usage; Memory retained after use; Memory leak; Ineffective mitigation,Out of memory; Memory leak,Out of memory; High memory usage; Memory retained after use; Memory leak; Ineffective mitigation,Discussion
+N0054,NeMo-RL,NVIDIA-NeMo/RL,2873,Formal,stage,Tests,Handoff,Tests,Discussion
+N0054,NeMo-RL,NVIDIA-NeMo/RL,2873,Formal,fault_pattern,Unknown,Other,Unknown,Discussion
+N0054,NeMo-RL,NVIDIA-NeMo/RL,2873,Formal,fix_pattern,Other,Memory-saving option,Other,Third researcher
+N0065,NeMo-RL,NVIDIA-NeMo/RL,3280,Formal,symptoms,Out of memory; High memory usage; Interrupted run,Out of memory,Out of memory; High memory usage; Interrupted run,Discussion
+N0065,NeMo-RL,NVIDIA-NeMo/RL,3280,Formal,stage,Initialization,Handoff,Initialization,Discussion
+N0069,NeMo-RL,NVIDIA-NeMo/RL,3322,Formal,root_cause,API misuse,Incorrect algorithm implementation,API misuse,Discussion
+N0069,NeMo-RL,NVIDIA-NeMo/RL,3322,Formal,symptoms,Out of memory; High memory usage; Memory retained after use; Ineffective mitigation,Out of memory; Memory retained after use,Out of memory; High memory usage; Memory retained after use; Ineffective mitigation,Discussion
+N0069,NeMo-RL,NVIDIA-NeMo/RL,3322,Formal,stage,Handoff,Checkpointing,Handoff,Discussion
+N0073,NeMo-RL,NVIDIA-NeMo/RL,3476,Formal,fault_pattern,Unnecessary allocation,Oversized allocation,Unnecessary allocation,Discussion

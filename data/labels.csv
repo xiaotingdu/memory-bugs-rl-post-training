@@ -1,0 +1,92 @@
+﻿bug_id,framework,repository,pull_request,root_cause,symptoms,stage,fault_pattern,fix_pattern
+M0164,TRL,huggingface/trl,1531,API misuse,Out of memory; Memory leak,Training,Untimely release,Explicit release
+M0176,TRL,huggingface/trl,1865,Unknown,Out of memory; Limited functionality,Training,Unknown,Memory-saving option
+M0201,TRL,huggingface/trl,2557,API misuse,Out of memory,Handoff,Unnecessary allocation,Memory-saving option
+M0209,TRL,huggingface/trl,2683,API misuse,Out of memory,Training,Unnecessary allocation,Allocation avoidance
+M0221,TRL,huggingface/trl,2776,Incorrect algorithm implementation,Out of memory; High memory usage,Generation,Oversized allocation,Allocation avoidance
+M0283,TRL,huggingface/trl,3740,API misuse,Workload-dependent growth,Training,Unnecessary allocation,Allocation avoidance
+M0299,TRL,huggingface/trl,4140,API misuse,Out of memory; Memory spike,Training,Unnecessary allocation,Allocation avoidance
+M0301,TRL,huggingface/trl,4238,API misuse,Out of memory; Memory retained after use,Tests,Untimely release,Explicit release
+M0317,TRL,huggingface/trl,5069,API misuse,Out of memory; Memory spike; Workload-dependent growth; Ineffective mitigation,Other,Unnecessary allocation,Allocation avoidance
+M0333,TRL,huggingface/trl,5197,Misconfiguration,Out of memory,Tests,Disabled memory saving,Memory-saving option
+M0349,TRL,huggingface/trl,5542,API misuse,High memory usage; Memory retained after use; Ineffective mitigation,Initialization,Unnecessary allocation,Allocation avoidance
+M0353,TRL,huggingface/trl,5680,Misconfiguration,Out of memory; High memory usage; Memory spike,Tests,Oversized allocation,Size adjustment
+M0354,TRL,huggingface/trl,5681,API misuse,Out of memory; Memory retained after use; Memory leak; Ineffective mitigation,Tests,Untimely release,Explicit release
+M0355,TRL,huggingface/trl,5687,Misconfiguration,Out of memory; Memory spike,Tests,Oversized allocation,Size adjustment
+M0357,TRL,huggingface/trl,5700,Concurrency issue,Memory retained after use; Memory leak; Ineffective mitigation,Training,Untimely release,Explicit release
+M0361,TRL,huggingface/trl,5730,Incorrect algorithm implementation,Out of memory; Memory retained after use; Memory leak; Ineffective mitigation,Training,Untimely release,Explicit release
+M0367,TRL,huggingface/trl,5760,Misconfiguration,Out of memory; High memory usage,Tests,Oversized allocation,Size adjustment
+M0373,TRL,huggingface/trl,5776,Incorrect algorithm implementation,Out of memory; Memory retained after use; Memory leak; Ineffective mitigation,Tests,Untimely release,Explicit release
+M0380,TRL,huggingface/trl,5799,Environment incompatibility,High memory usage; Memory retained after use; Ineffective mitigation; Other,Unknown,Untimely release,Explicit release
+M0381,TRL,huggingface/trl,5801,Misconfiguration,Out of memory; High memory usage; Memory spike,Tests,Oversized allocation,Size adjustment
+M0395,TRL,huggingface/trl,6103,Misconfiguration,Out of memory; Interrupted run,Tests,Oversized allocation,Size adjustment
+M0407,TRL,huggingface/trl,6554,API misuse,Out of memory; Memory spike,Training,Unnecessary allocation,Allocation avoidance
+M0435,TRL,huggingface/trl,7380,API misuse,Out of memory; Memory leak; Interrupted run,Tests,Unnecessary allocation,Allocation avoidance
+M0439,TRL,huggingface/trl,7412,API misuse,Limited functionality; Interrupted run,Tests,Other,Other
+M0681,veRL,verl-project/verl,60,Type issue,Out of memory; High memory usage; Workload-dependent growth; Interrupted run; Other,Training,Unnecessary allocation,Allocation avoidance
+M0699,veRL,verl-project/verl,402,API misuse,Out of memory,Initialization,Untimely release,Explicit release
+M0707,veRL,verl-project/verl,495,Incorrect algorithm implementation,Out of memory; High memory usage,Training,Unnecessary allocation,Allocation avoidance
+M0716,veRL,verl-project/verl,575,Incorrect algorithm implementation,Out of memory,Handoff,Untimely release,Explicit release
+M0730,veRL,verl-project/verl,749,Type issue,Out of memory; High memory usage; Interrupted run,Initialization,Oversized allocation,Allocation avoidance
+M0743,veRL,verl-project/verl,986,API misuse,Out of memory,Other,Oversized allocation,Size adjustment
+M0744,veRL,verl-project/verl,987,Incorrect algorithm implementation,Out of memory,Handoff,Unnecessary allocation,Explicit release
+M0746,veRL,verl-project/verl,998,Incorrect algorithm implementation,Out of memory,Initialization,Unnecessary allocation,Allocation avoidance
+M0788,veRL,verl-project/verl,1629,Incorrect algorithm implementation,Out of memory; High memory usage,Training,Unnecessary allocation,Allocation avoidance
+M0802,veRL,verl-project/verl,1766,Environment incompatibility,Memory retained after use; Ineffective mitigation,Handoff,Disabled memory saving,Explicit release
+M0809,veRL,verl-project/verl,1911,Incorrect algorithm implementation,Out of memory; High memory usage; Memory spike,Handoff,Unnecessary allocation,Memory-saving option
+M0827,veRL,verl-project/verl,2105,API misuse,Out of memory; High memory usage; Interrupted run; Other,Training,Oversized allocation,Size adjustment
+M0843,veRL,verl-project/verl,2253,API misuse,Out of memory; Limited functionality,Handoff,Untimely release,Explicit release
+M0857,veRL,verl-project/verl,2459,Misconfiguration,Out of memory,Handoff,Disabled memory saving,Memory-saving option
+M0875,veRL,verl-project/verl,2606,Dependency defect,Out of memory,Initialization,Unknown,Allocation avoidance
+M0880,veRL,verl-project/verl,2678,API misuse,Out of memory; High memory usage,Handoff,Untimely release,Explicit release
+M0900,veRL,verl-project/verl,2908,Incorrect algorithm implementation,High memory usage,Training,Unnecessary allocation,Allocation avoidance
+M0912,veRL,verl-project/verl,3007,API misuse,Out of memory,Handoff,Unnecessary allocation,Allocation avoidance
+M0978,veRL,verl-project/verl,3861,API misuse,Memory retained after use,Initialization,Untimely release,Explicit release
+M0993,veRL,verl-project/verl,4005,Incorrect algorithm implementation,Out of memory,Generation,Untimely release,Explicit release
+M0994,veRL,verl-project/verl,4007,API incompatibility,Out of memory,Handoff,Disabled memory saving,Memory-saving option
+M1023,veRL,verl-project/verl,4430,API misuse,Unknown,Initialization,Untimely release,Explicit release
+M1050,veRL,verl-project/verl,4944,API misuse,Out of memory,Handoff,Unnecessary allocation,Allocation avoidance
+M1091,veRL,verl-project/verl,5384,API misuse,Memory retained after use; Limited functionality,Initialization,Untimely release,Explicit release
+M1092,veRL,verl-project/verl,5406,API misuse,High memory usage; Memory retained after use; Ineffective mitigation,Initialization,Untimely release,Explicit release
+M1093,veRL,verl-project/verl,5412,Incorrect algorithm implementation,Memory retained after use; Ineffective mitigation,Handoff,Untimely release,Explicit release
+M1101,veRL,verl-project/verl,5516,Incorrect algorithm implementation,Out of memory,Initialization,Disabled memory saving,Memory-saving option
+M1119,veRL,verl-project/verl,5705,Misconfiguration,Out of memory,Checkpointing,Unnecessary allocation,Memory-saving option
+M1131,veRL,verl-project/verl,5814,Environment incompatibility,Out of memory,Unknown,Disabled memory saving,Memory-saving option
+M1159,veRL,verl-project/verl,6193,Incorrect algorithm implementation,Out of memory; Memory spike; Interrupted run,Handoff,Unnecessary allocation,Allocation avoidance
+M1192,veRL,verl-project/verl,6447,API misuse,Memory spike; Memory retained after use; Memory leak; Ineffective mitigation,Handoff,Untimely release,Explicit release
+M1196,veRL,verl-project/verl,6456,Environment incompatibility,Out of memory; Memory retained after use; Ineffective mitigation,Handoff,Untimely release,Explicit release
+M1208,veRL,verl-project/verl,6593,Incorrect algorithm implementation,Out of memory; High memory usage; Memory spike,Training,Unnecessary allocation,Allocation avoidance
+M1212,veRL,verl-project/verl,6635,Incorrect algorithm implementation,Out of memory; Memory retained after use; Ineffective mitigation,Handoff,Untimely release,Explicit release
+M1219,veRL,verl-project/verl,6699,API misuse,Out of memory; Memory retained after use; Memory leak,Training,Untimely release,Explicit release
+M1223,veRL,verl-project/verl,6738,API misuse,Out of memory; Memory spike,Handoff,Unnecessary allocation,Allocation avoidance
+M1253,veRL,verl-project/verl,6952,Incorrect algorithm implementation,Out of memory; Memory retained after use; Memory leak; Ineffective mitigation,Handoff,Untimely release,Explicit release
+M1258,veRL,verl-project/verl,6984,Incorrect algorithm implementation,Out of memory; Workload-dependent growth; Memory retained after use; Memory leak; Ineffective mitigation,Training,Untimely release,Explicit release
+M1264,veRL,verl-project/verl,7055,Type issue,Out of memory; Memory spike,Unknown,Unnecessary allocation,Allocation avoidance
+M1307,veRL,verl-project/verl,7458,API misuse,High memory usage,Training,Disabled memory saving,Memory-saving option
+M1320,veRL,verl-project/verl,7539,Incorrect algorithm implementation,High memory usage,Unknown,Unnecessary allocation,Allocation avoidance
+M1322,veRL,verl-project/verl,7553,Incorrect algorithm implementation,Memory spike; Workload-dependent growth; Ineffective mitigation,Training,Oversized allocation,Allocation avoidance
+M1354,veRL,verl-project/verl,7874,Environment incompatibility,Out of memory; Memory retained after use; Memory leak; Interrupted run,Training,Untimely release,Explicit release
+N0002,NeMo-RL,NVIDIA-NeMo/RL,123,Environment incompatibility,Out of memory; High memory usage; Memory retained after use; Ineffective mitigation; Limited functionality,Handoff,Untimely release,Explicit release
+N0003,NeMo-RL,NVIDIA-NeMo/RL,285,API misuse,Out of memory; Limited functionality,Checkpointing,Unnecessary allocation,Memory-saving option
+N0005,NeMo-RL,NVIDIA-NeMo/RL,544,Incorrect algorithm implementation,Out of memory,Initialization,Unnecessary allocation,Allocation avoidance
+N0006,NeMo-RL,NVIDIA-NeMo/RL,658,Misconfiguration,Out of memory,Tests,Oversized allocation,Size adjustment
+N0008,NeMo-RL,NVIDIA-NeMo/RL,709,Misconfiguration,Out of memory,Unknown,Disabled memory saving,Memory-saving option
+N0009,NeMo-RL,NVIDIA-NeMo/RL,875,Incorrect algorithm implementation,Out of memory; High memory usage; Memory retained after use,Training,Untimely release,Explicit release
+N0012,NeMo-RL,NVIDIA-NeMo/RL,926,API misuse,Out of memory; High memory usage; Ineffective mitigation; Limited functionality,Training,Disabled memory saving,Memory-saving option
+N0015,NeMo-RL,NVIDIA-NeMo/RL,1109,Incorrect algorithm implementation,Out of memory; Ineffective mitigation,Training,Disabled memory saving,Explicit release
+N0018,NeMo-RL,NVIDIA-NeMo/RL,1159,API misuse,Out of memory; Memory retained after use,Handoff,Untimely release,Explicit release
+N0022,NeMo-RL,NVIDIA-NeMo/RL,1257,Misconfiguration,High memory usage,Tests,Disabled memory saving,Memory-saving option
+N0031,NeMo-RL,NVIDIA-NeMo/RL,1715,Misconfiguration,Out of memory,Tests,Oversized allocation,Size adjustment
+N0040,NeMo-RL,NVIDIA-NeMo/RL,2285,Incorrect algorithm implementation,Out of memory,Handoff,Untimely release,Explicit release
+N0042,NeMo-RL,NVIDIA-NeMo/RL,2300,Misconfiguration,Out of memory,Tests,Oversized allocation,Size adjustment
+N0043,NeMo-RL,NVIDIA-NeMo/RL,2342,Misconfiguration,Out of memory,Tests,Oversized allocation,Size adjustment
+N0051,NeMo-RL,NVIDIA-NeMo/RL,2670,Incorrect algorithm implementation,Out of memory; High memory usage; Memory retained after use; Memory leak; Ineffective mitigation,Handoff,Untimely release,Explicit release
+N0052,NeMo-RL,NVIDIA-NeMo/RL,2772,API misuse,Out of memory; Memory retained after use,Handoff,Untimely release,Explicit release
+N0054,NeMo-RL,NVIDIA-NeMo/RL,2873,API incompatibility,Out of memory,Tests,Unknown,Other
+N0055,NeMo-RL,NVIDIA-NeMo/RL,2883,Incorrect algorithm implementation,Out of memory; Memory spike; Workload-dependent growth; Ineffective mitigation,Training,Unnecessary allocation,Allocation avoidance
+N0059,NeMo-RL,NVIDIA-NeMo/RL,2996,Misconfiguration,Out of memory,Unknown,Oversized allocation,Size adjustment
+N0061,NeMo-RL,NVIDIA-NeMo/RL,3093,Misconfiguration,Out of memory,Tests,Oversized allocation,Size adjustment
+N0065,NeMo-RL,NVIDIA-NeMo/RL,3280,API incompatibility,Out of memory; High memory usage; Interrupted run,Initialization,Oversized allocation,Size adjustment
+N0069,NeMo-RL,NVIDIA-NeMo/RL,3322,API misuse,Out of memory; High memory usage; Memory retained after use; Ineffective mitigation,Handoff,Untimely release,Explicit release
+N0073,NeMo-RL,NVIDIA-NeMo/RL,3476,Incorrect algorithm implementation,Out of memory; High memory usage,Training,Unnecessary allocation,Allocation avoidance
+N0084,NeMo-RL,NVIDIA-NeMo/RL,4034,API incompatibility,Out of memory; High memory usage,Tests,Disabled memory saving,Memory-saving option

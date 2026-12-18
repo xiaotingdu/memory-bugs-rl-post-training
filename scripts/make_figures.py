@@ -1,8 +1,9 @@
-"""Draw the three data figures of the paper from data/labels.csv.
+"""Draw the four data figures of the paper from data/labels.csv.
 
 figures/fig_root_bars.pdf      Figure 4, root causes by framework
 figures/fig_symptoms.pdf       Figure 5, symptoms by framework
 figures/fig_stage_stacked.pdf  Figure 6, stages by framework
+figures/fig_root_pattern.pdf   Figure 7, root causes by bug pattern
 
 The colors differ from the gray scale of the paper; the counts are the same.
 """
@@ -13,6 +14,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib.colors import LinearSegmentedColormap
 from matplotlib.patches import Rectangle
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -127,6 +129,35 @@ def fig_stage_stacked(bugs):
     save(fig, "fig_stage_stacked.pdf")
 
 
+PATTERNS = ["Untimely release", "Unnecessary allocation", "Oversized allocation", "Disabled memory saving"]
+HEAT_ROOTS = ["API misuse", "Incorrect algorithm implementation", "Misconfiguration", "Environment incompatibility",
+              "API incompatibility", "Type issue", "Concurrency issue", "Dependency defect", "Unknown"]
+
+
+def fig_root_pattern(bugs):
+    cols = PATTERNS + ["Other or unknown"]
+    pat = lambda r: r["fault_pattern"] if r["fault_pattern"] in PATTERNS else "Other or unknown"
+    m = [[sum(r["root_cause"] == c and pat(r) == p for r in bugs) for p in cols] for c in HEAT_ROOTS]
+    assert sum(map(sum, m)) == len(bugs)
+    cmap = LinearSegmentedColormap.from_list("heat", ["#FFFFFF", "#7EBAB4", "#265873"])
+    fig, ax = plt.subplots(figsize=(TW, 2.6))
+    ax.pcolormesh([x - .5 for x in range(len(cols) + 1)], [y - .5 for y in range(len(HEAT_ROOTS) + 1)], m, cmap=cmap,
+                  vmin=0, vmax=max(map(max, m)), edgecolors="white", linewidth=1.2)
+    ax.set_xlim(-.5, len(cols) - .5)
+    ax.set_ylim(len(HEAT_ROOTS) - .5, -.5)
+    for i, row in enumerate(m):
+        for j, n in enumerate(row):
+            ax.text(j, i, str(n), ha="center", va="center", fontsize=7, color="white" if n >= 9 else INK)
+    tot = [sum(row[j] for row in m) for j in range(len(cols))]
+    ax.set_xticks(range(len(cols)), [p.replace(" ", "\n", 1) + f" ({t})" for p, t in zip(cols, tot)])
+    ax.set_yticks(range(len(HEAT_ROOTS)), [f"{c} ({sum(row)})" for c, row in zip(HEAT_ROOTS, m)])
+    ax.xaxis.tick_top()
+    ax.tick_params(length=0)
+    for s in ax.spines.values():
+        s.set_visible(False)
+    save(fig, "fig_root_pattern.pdf")
+
+
 def main():
     with (ROOT / "data" / "labels.csv").open(encoding="utf-8-sig", newline="") as f:
         bugs = list(csv.DictReader(f))
@@ -134,6 +165,7 @@ def main():
     fig_root_bars(bugs)
     fig_symptoms(bugs)
     fig_stage_stacked(bugs)
+    fig_root_pattern(bugs)
 
 
 if __name__ == "__main__":

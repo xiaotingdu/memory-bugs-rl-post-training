@@ -1,7 +1,7 @@
 """Compute the numbers reported in the paper from the data of this package.
 
 Reads data/collection.csv, data/candidates.csv, the screening judgments of the two models in
-data/model_screening.csv, data/relabel/filtering_judgments.csv, data/labels.csv, and data/handoff_coding.csv,
+data/model_screening.csv, data/relabel/filtering_judgments.csv, and data/labels.csv,
 and writes results/paper_numbers.json. The agreement of the two annotators (Table 3) is computed by agreement.py.
 """
 import csv
@@ -73,11 +73,10 @@ def main():
 
     for r in L:
         r["sym"] = [s.strip() for s in r["symptoms"].split(";") if s.strip()]
-    H = {r["bug_id"]: r for r in rows("handoff_coding.csv")}
     n = len(L)
     hand = [r for r in L if r["stage"] == "Handoff"]
     other = [r for r in L if r["stage"] != "Handoff"]
-    assert n == 91 and {r["bug_id"] for r in hand} == set(H)
+    assert n == 91 and len(hand) == 24
 
     # RQ1: root causes (Figure 4).
     rc = Counter(r["root_cause"] for r in L)
@@ -101,33 +100,13 @@ def main():
     # RQ3: stages (Figure 6).
     out["rq3"] = {"stage": {s: pct(v, n) for s, v in Counter(r["stage"] for r in L).most_common()},
                   "by_framework": {f: count([r for r in L if r["framework"] == f], "stage") for f in FW},
-                  "handoff_per_1000_merged": {f: round(1000 * sum(r["framework"] == f for r in hand) / merged[f], 1) for f in FW},
-                  "switch_direction": count(H.values(), "switch_direction"),
-                  "placement": count(H.values(), "placement")}
+                  "handoff_per_1000_merged": {f: round(1000 * sum(r["framework"] == f for r in hand) / merged[f], 1) for f in FW}}
 
-    # RQ4: transition operations (Table 4).
-    rq4 = {}
-    for p in count(H.values(), "handoff_point"):
-        rs = [r for r in hand if H[r["bug_id"]]["handoff_point"] == p]
-        hs = [H[r["bug_id"]] for r in rs]
-        rq4[p] = {"n": len(rs), "fault_pattern": count(rs, "fault_pattern"), "fix_pattern": count(rs, "fix_pattern"),
-                  "root_cause": count(rs, "root_cause"),
-                  **{c: count(hs, c) for c in ("switch_direction", "symptom_stage", "placement", "reporting_system",
-                                               "holding_system")}}
-    det = [h for h in H.values() if {h["reporting_system"], h["holding_system"]} <= {"Trainer", "Inference engine"}]
-    out["rq4"] = {"by_handoff_point": rq4, "symptom_stage": count(H.values(), "symptom_stage"),
-                  "holding_system": count(H.values(), "holding_system"),
-                  "both_systems_determined": len(det),
-                  "systems_differ": sorted(f'{h["framework"]} {h["pull_request"]}' for h in det
-                                           if h["reporting_system"] != h["holding_system"]),
-                  "holding_when_engine_reports": count([h for h in H.values() if h["reporting_system"] == "Inference engine"],
-                                                       "holding_system")}
-
-    # RQ5: bug and repair patterns (Tables 5 and 6).
+    # RQ4: bug and repair patterns (Tables 4 and 5).
     fc = Counter(r["fault_pattern"] for r in L)
     four = [r for r in L if r["fault_pattern"] in CORR]
     over = [r for r in L if r["fault_pattern"] in OVER]
-    out["rq5"] = {
+    out["rq4"] = {
         "fault_pattern": {f: pct(fc[f], n) for f in FAULTS},
         "fault_pattern_by_group": {g: {f: sum(r["fault_pattern"] == f for r in rs) for f in FAULTS} | {"n": len(rs)}
                                    for g, rs in [*((f, [r for r in L if r["framework"] == f]) for f in FW),
@@ -142,16 +121,16 @@ def main():
                                       "out_of_memory_without_these": sum("Out of memory" in r["sym"] and not GROWTH & set(r["sym"])
                                                                          for r in over)}}
 
-    # Out-of-memory bugs by stage and bug pattern (Table 7), and root causes by bug pattern (Table 8).
+    # Out-of-memory bugs by stage and bug pattern (Table 6), and root causes by bug pattern (Figure 7).
     STAGES = ["Initialization", "Generation", "Training", "Handoff", "Checkpointing", "Tests", "Other", "Unknown"]
     PATTERNS = FAULTS[:4] + ["Other or unknown"]
     def pattern(r):
         return r["fault_pattern"] if r["fault_pattern"] in FAULTS[:4] else "Other or unknown"
-    out["table7_stage_by_pattern"] = {
+    out["table6_stage_by_pattern"] = {
         s: {p: {"all": sum(r["stage"] == s and pattern(r) == p for r in L),
                 "out_of_memory": sum(r["stage"] == s and pattern(r) == p for r in oom)} for p in PATTERNS}
         for s in STAGES}
-    out["table8_root_cause_by_pattern"] = {
+    out["figure7_root_cause_by_pattern"] = {
         c: {p: sum(r["root_cause"] == c and pattern(r) == p for r in L) for p in PATTERNS}
         for c, _ in rc.most_common()}
 

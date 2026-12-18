@@ -1,7 +1,7 @@
 """Agreement of the two annotators before discussion (Table 3 of the paper).
 
-Reads data/relabel/filtering_judgments.csv, data/relabel/labels_before_discussion.csv, and
-data/relabel/handoff_coding_before_discussion.csv, and writes results/agreement.json.
+Reads data/relabel/filtering_judgments.csv and data/relabel/labels_before_discussion.csv, and writes
+results/agreement.json.
 For the five dimensions, only the 61 memory bugs of the formal round are counted, because the labels of the two
 calibration rounds shaped the codebook. For the symptoms, kappa is computed over all decisions of whether a bug
 exhibits each of the nine symptom categories (61 x 9), and also for each category separately; "same" counts the
@@ -16,7 +16,6 @@ ROOT = Path(__file__).resolve().parent.parent
 SYMPTOMS = ["Out of memory", "High memory usage", "Memory spike", "Workload-dependent growth",
             "Memory retained after use", "Memory leak", "Ineffective mitigation", "Limited functionality",
             "Interrupted run"]
-CODES = ["handoff_point", "switch_direction", "placement", "symptom_stage", "reporting_system", "holding_system"]
 
 
 def rows(name):
@@ -54,9 +53,6 @@ def main():
     out["labeling"]["symptoms"] = {"bugs": len(lab), "same": sum(x == y for x, y in zip(sa, sb)),
                                    "kappa_pooled": round(kappa(pa, pb), 2), "decisions": len(pa),
                                    "kappa_min": min(per.values()), "kappa_max": max(per.values()), "per_symptom": per}
-
-    h = rows("handoff_coding_before_discussion.csv")
-    out["handoff_coding"] = {c: entry([r[c + "_a"] for r in h], [r[c + "_b"] for r in h]) for c in CODES}
 
     (ROOT / "results").mkdir(exist_ok=True)
     (ROOT / "results" / "agreement.json").write_text(json.dumps(out, indent=1), encoding="utf-8")

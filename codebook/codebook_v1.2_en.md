@@ -1,7 +1,7 @@
 # Codebook of the two annotators (version 1.2), English translation
 
 This is an English translation of the Chinese codebook (version 1.2) that the annotators used.
-The codebook was frozen before the formal round of labeling. Version 1.2 revised only the definitions of the root cause (Section 2.1) and the symptoms (Section 2.2) after the first calibration round, and the revised rules are marked "(revised in version 1.2)" or "(added in version 1.2)". The appendix holds the clarifications of the criteria of Section 1, which the annotators received before groups 2 and 3.
+The codebook was frozen before the formal round of labeling. Version 1.2 revised only the definitions of the root cause (Section 2.1) and the symptoms (Section 2.2) after the first calibration round, and the revised rules are marked "(revised in version 1.2)" or "(added in version 1.2)". The appendix holds the clarifications of the criteria of Section 1, which the annotators received before group 2.
 **All examples in this codebook are fictitious.** None is taken from the records that the annotators labeled.
 
 ## 0. General rules
@@ -11,7 +11,7 @@ The codebook was frozen before the formal round of labeling. Version 1.2 revised
 - **Independent labeling.** During labeling, an annotator does not discuss with the other annotator and does not look at the labels of the models or any other existing labels.
 - **Every cell is filled.** Every dimension gets one value. When no category fits, choose "Other" and explain in one sentence in the reason column. When the record does not allow a decision, choose "Unknown". Do not choose a category that fits only partly in order to avoid "Other".
 - **Reason column.** Each row gets one sentence of reason, preferably a sentence quoted from the record. The reason column is used in the discussion of disagreements.
-- **Order.** Group 1 (memory bug or not) is labeled first. The annotators receive the sheet of group 2 only after the final decisions of group 1 are made, and likewise for group 3.
+- **Order.** Group 1 (memory bug or not) is labeled first. The annotators receive the sheet of group 2 only after the final decisions of group 1 are made.
 
 ## 1. Group 1: memory bug or not (single choice: yes, no)
 
@@ -167,18 +167,7 @@ Decision rules:
 - **X1 The fault pattern describes the code before the fix, and the fix pattern describes the change.** The two are decided separately and need not correspond one to one.
 - **X2 Configuration-only fixes.** Changing a value is "Size adjustment"; enabling, disabling, or extending a mechanism is "Memory-saving option".
 
-## 3. Group 3: handoff codes (only for bugs whose final stage is "Handoff"; single choice per code)
-
-| Code | Options and definitions |
-|---|---|
-| Handoff point | **Weight synchronization and resharding**: after training, the trainer's sharded parameters are gathered, resharded to the parallel layout of the inference engine if needed, and transferred to the inference engine. **Sleep and wake-up**: the inference engine offloads its weights or discards its KV cache when it sleeps and reallocates them when it wakes up. **Offloading and reloading**: the trainer moves its parameters and optimizer states to host memory before generation and back before training. **Cache release**: at another switch, the side whose stage ends returns the memory that its allocator caches. When a bug involves two handoff points, choose the one that causes the memory problem and name the other in the reason column |
-| Direction of the switch | Training to generation; generation to training; first switch after initialization |
-| Placement of the two systems | Shared GPUs; separate GPUs; not stated. Decided from the configuration or the reproduction command stated in the record, not presumed from the default of the framework |
-| Stage in which the symptom surfaces | During the handoff; next generation; next training; not stated |
-| System in which the error appears | Trainer; inference engine; other; not stated. Where the error or exception of the record appears |
-| System that held the memory at fault | Trainer; inference engine; both; not stated. The system that held or allocated the memory at fault when the error occurred, decided from the code diff and the record together |
-
-## 4. Discussion and adjudication
+## 3. Discussion and adjudication
 
 - After both annotators finish a group, the agreement before discussion is computed and all disagreements are listed.
 - The two annotators discuss every disagreement and may reread the record. The discussion is based only on this codebook and the record.
@@ -187,7 +176,7 @@ Decision rules:
 
 ## Appendix: clarifications of the criteria of group 1
 
-These clarifications were written after the discussion of group 1, from the decisions of the third researcher on 8 disagreements and the answers to 7 questions about the criteria. They were given to the annotators for groups 2 and 3. The decisions of group 1 already made are not changed by them. All examples are fictitious.
+These clarifications were written after the discussion of group 1, from the decisions of the third researcher on 8 disagreements and the answers to 7 questions about the criteria. They were given to the annotators for group 2. The decisions of group 1 already made are not changed by them. All examples are fictitious.
 
 ### A.1 Criterion 1 (the failure has occurred)
 

@@ -384,195 +384,9 @@
    "veRL": 5.5,
    "NeMo-RL": 3.1,
    "TRL": 0.3
-  },
-  "switch_direction": {
-   "Training to generation": 14,
-   "Not stated": 7,
-   "Generation to training": 2,
-   "First switch after initialization": 1
-  },
-  "placement": {
-   "Not stated": 16,
-   "Shared GPUs": 7,
-   "Separate GPUs": 1
   }
  },
  "rq4": {
-  "by_handoff_point": {
-   "Offloading and reloading": {
-    "n": 11,
-    "fault_pattern": {
-     "Untimely release": 9,
-     "Disabled memory saving": 1,
-     "Unnecessary allocation": 1
-    },
-    "fix_pattern": {
-     "Explicit release": 10,
-     "Allocation avoidance": 1
-    },
-    "root_cause": {
-     "Incorrect algorithm implementation": 5,
-     "API misuse": 4,
-     "Environment incompatibility": 2
-    },
-    "switch_direction": {
-     "Not stated": 5,
-     "Training to generation": 5,
-     "Generation to training": 1
-    },
-    "symptom_stage": {
-     "During the handoff": 8,
-     "Next generation": 2,
-     "Next training": 1
-    },
-    "placement": {
-     "Not stated": 6,
-     "Shared GPUs": 4,
-     "Separate GPUs": 1
-    },
-    "reporting_system": {
-     "Trainer": 9,
-     "Inference engine": 2
-    },
-    "holding_system": {
-     "Trainer": 11
-    }
-   },
-   "Weight synchronization and resharding": {
-    "n": 5,
-    "fault_pattern": {
-     "Unnecessary allocation": 4,
-     "Untimely release": 1
-    },
-    "fix_pattern": {
-     "Allocation avoidance": 3,
-     "Memory-saving option": 1,
-     "Explicit release": 1
-    },
-    "root_cause": {
-     "API misuse": 4,
-     "Incorrect algorithm implementation": 1
-    },
-    "switch_direction": {
-     "Training to generation": 5
-    },
-    "symptom_stage": {
-     "During the handoff": 3,
-     "Not reported": 2
-    },
-    "placement": {
-     "Not stated": 4,
-     "Shared GPUs": 1
-    },
-    "reporting_system": {
-     "Not stated": 4,
-     "Trainer": 1
-    },
-    "holding_system": {
-     "Trainer": 3,
-     "Not stated": 1,
-     "Inference engine": 1
-    }
-   },
-   "Sleep and wake-up": {
-    "n": 5,
-    "fault_pattern": {
-     "Unnecessary allocation": 2,
-     "Disabled memory saving": 2,
-     "Untimely release": 1
-    },
-    "fix_pattern": {
-     "Memory-saving option": 3,
-     "Explicit release": 2
-    },
-    "root_cause": {
-     "Incorrect algorithm implementation": 2,
-     "Misconfiguration": 1,
-     "API incompatibility": 1,
-     "Environment incompatibility": 1
-    },
-    "switch_direction": {
-     "Training to generation": 3,
-     "Not stated": 1,
-     "Generation to training": 1
-    },
-    "symptom_stage": {
-     "During the handoff": 3,
-     "Not reported": 1,
-     "Next training": 1
-    },
-    "placement": {
-     "Not stated": 3,
-     "Shared GPUs": 2
-    },
-    "reporting_system": {
-     "Inference engine": 3,
-     "Not stated": 1,
-     "Trainer": 1
-    },
-    "holding_system": {
-     "Inference engine": 5
-    }
-   },
-   "Cache release": {
-    "n": 3,
-    "fault_pattern": {
-     "Untimely release": 3
-    },
-    "fix_pattern": {
-     "Explicit release": 3
-    },
-    "root_cause": {
-     "API misuse": 2,
-     "Incorrect algorithm implementation": 1
-    },
-    "switch_direction": {
-     "Training to generation": 1,
-     "First switch after initialization": 1,
-     "Not stated": 1
-    },
-    "symptom_stage": {
-     "During the handoff": 2,
-     "Not reported": 1
-    },
-    "placement": {
-     "Not stated": 3
-    },
-    "reporting_system": {
-     "Inference engine": 2,
-     "Not stated": 1
-    },
-    "holding_system": {
-     "Trainer": 2,
-     "Not stated": 1
-    }
-   }
-  },
-  "symptom_stage": {
-   "During the handoff": 16,
-   "Not reported": 4,
-   "Next training": 2,
-   "Next generation": 2
-  },
-  "holding_system": {
-   "Trainer": 16,
-   "Inference engine": 6,
-   "Not stated": 2
-  },
-  "both_systems_determined": 17,
-  "systems_differ": [
-   "NeMo-RL 1159",
-   "NeMo-RL 3322",
-   "veRL 575",
-   "veRL 6456"
-  ],
-  "holding_when_engine_reports": {
-   "Trainer": 3,
-   "Inference engine": 3,
-   "Not stated": 1
-  }
- },
- "rq5": {
   "fault_pattern": {
    "Untimely release": {
     "k": 31,
@@ -723,7 +537,7 @@
    "out_of_memory_without_these": 35
   }
  },
- "table7_stage_by_pattern": {
+ "table6_stage_by_pattern": {
   "Initialization": {
    "Untimely release": {
     "all": 5,
@@ -901,7 +715,7 @@
    }
   }
  },
- "table8_root_cause_by_pattern": {
+ "figure7_root_cause_by_pattern": {
   "API misuse": {
    "Untimely release": 15,
    "Unnecessary allocation": 12,

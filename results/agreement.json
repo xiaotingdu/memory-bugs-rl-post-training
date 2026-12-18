@@ -49,37 +49,5 @@
     "Interrupted run": 0.64
    }
   }
- },
- "handoff_coding": {
-  "handoff_point": {
-   "bugs": 24,
-   "same": 19,
-   "kappa": 0.71
-  },
-  "switch_direction": {
-   "bugs": 24,
-   "same": 23,
-   "kappa": 0.92
-  },
-  "placement": {
-   "bugs": 24,
-   "same": 19,
-   "kappa": 0.52
-  },
-  "symptom_stage": {
-   "bugs": 24,
-   "same": 16,
-   "kappa": 0.44
-  },
-  "reporting_system": {
-   "bugs": 24,
-   "same": 16,
-   "kappa": 0.45
-  },
-  "holding_system": {
-   "bugs": 24,
-   "same": 20,
-   "kappa": 0.67
-  }
  }
 }
